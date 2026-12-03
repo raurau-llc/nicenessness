@@ -1,0 +1,1037 @@
+[
+  {
+    "id": "T370",
+    "slug": "ss27-action-painting-color-field",
+    "title": "飛沫は刷る、色のにじみは織る\nP.MAXIMとROTHKO",
+    "deck": "抽象絵画を「柄」にする、二つの方法。",
+    "category": "DRESS / 着る",
+    "context": "抽象表現主義と布",
+    "model": "P.MAXIM",
+    "season": "SS27",
+    "item": "p-maxim-ss27",
+    "place": "米国・日本",
+    "period": "1940〜50年代／2027年春夏",
+    "eras": [
+      "1940s",
+      "1950s",
+      "2020s"
+    ],
+    "regions": [
+      {
+        "id": "us",
+        "name": "米国",
+        "role": "背景・デザイン参照"
+      },
+      {
+        "id": "jp",
+        "name": "日本",
+        "role": "企画・制作"
+      }
+    ],
+    "tags": [
+      "SS27",
+      "抽象表現主義",
+      "プリント",
+      "織り"
+    ],
+    "opening": "絵の具を落としたようなブルゾンと、色が隣の升目へ入り込んで見えるチェックのシャツ。「Abstract Presence」を名にした27SSには、絵画を服へ持ち込む二つの方法がある。柄の派手さよりも、どの段階で布に色を渡したかが面白い。",
+    "opening_refs": [
+      "F01",
+      "F02",
+      "F03"
+    ],
+    "sections": [
+      {
+        "id": "scale",
+        "title": "身振りと、色の面。",
+        "paragraphs": [
+          "メトロポリタン美術館の解説では、抽象表現主義の中に、描く行為や筆跡を前に出す流れと、広い色面で鑑賞者を包む流れが並ぶ。ポロックとロスコはそれぞれを考える入口になる。",
+          "この二つを服に当てはめると、布はもう動かない画面ではない。立って見ると一続きの柄も、腕が曲がれば見える部分が途切れる。絵画と同じ色でも、服は違う仕方で目に入る。"
+        ],
+        "fact_ids": [
+          "F04"
+        ]
+      },
+      {
+        "id": "print",
+        "title": "偶然らしさを、型で重ねる。",
+        "paragraphs": [
+          "P.MAXIMの飛沫は、一着ずつ絵の具を投げた跡ではない。ブランドによると、レーヨンと綿を交織したギャバジンに、シルクスクリーンで色を抜きながら着色する工程を重ね、さらにスプレーで褪色をつくる。",
+          "型で繰り返せる工程を選びながら、出来上がりでは線を整えすぎない。自由に広がったように見える色と、それを再現する手順の距離が、このブルゾンの読みどころだ。"
+        ],
+        "fact_ids": [
+          "F02"
+        ]
+      },
+      {
+        "id": "loom",
+        "title": "格子の縁を、糸で曖昧にする。",
+        "paragraphs": [
+          "ROTHKOは色を刷ったチェックではない。公式が説明するのは、風合いや太さの異なる糸を組み合わせたジャカードの格子だ。目印のように明瞭であるはずのチェックに、遠くから見ると色の層が先に見える余地がある。",
+          "ロスコの絵と見比べるなら、色名を当てるよりも境目を見たい。近くでは糸が止まる位置があり、離れると、その境目だけが曖昧になる。"
+        ],
+        "fact_ids": [
+          "F03",
+          "F04"
+        ]
+      }
+    ],
+    "closing": "シャツもブルゾンも、先に「何が描かれているか」を聞くより、色がプリントの層にあるのか、糸そのものにあるのかを見る方が、違いが残る。",
+    "bridge_title": "絵画を、布の工程へ。",
+    "bridge": "P.MAXIMは色の重なりを着色抜染で、ROTHKOは格子の奥行きを織りで出したと公式が説明する。",
+    "bridge_refs": [
+      "F02",
+      "F03"
+    ],
+    "boundary": "絵画史は見方の補助線。ポロックやロスコの特定作品を図柄として転用したとは確認していない。",
+    "product_title": "絵画を、布の工程へ。",
+    "product_paragraphs": [
+      "加工の見え方として、P.MAXIMは褪色までが表情の一部。ROTHKOを手に取れるなら、表裏の柄の見え方と、糸どうしの境目を調べてみたい。"
+    ],
+    "product_refs": [
+      "F02",
+      "F03"
+    ],
+    "status": "ready",
+    "editorialCredit": "NICENESSness 編集",
+    "publishedAt": "2026-12-04",
+    "modifiedAt": "2026-12-04",
+    "products": [
+      {
+        "id": "p-maxim-ss27",
+        "model": "P.MAXIM",
+        "season": "SS27",
+        "number": "NN-2102B19",
+        "url": "https://www.niceness.jp/ja/products/p-maxim-ss27",
+        "retained": "日常着のブルゾン型。",
+        "changed": "ギャバジンに着色抜染を重ねる。",
+        "factRefs": [
+          "F02"
+        ]
+      },
+      {
+        "id": "rothko-ss27",
+        "model": "ROTHKO",
+        "season": "SS27",
+        "number": "NN-0102Y19",
+        "url": "https://www.niceness.jp/ja/products/rothko-ss27",
+        "retained": "両胸ポケットを持つワークシャツ。",
+        "changed": "糸の違いを織り分け、チェックに色の層をつくる。",
+        "factRefs": [
+          "F03"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "B01",
+        "title": "Abstract Presence",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/collection-detail/ss27-collection",
+        "kind": "brand"
+      },
+      {
+        "id": "P.MAXIM",
+        "title": "P.MAXIM · SS27",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/p-maxim-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "ROTHKO",
+        "title": "ROTHKO · SS27",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/rothko-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "H01",
+        "title": "Abstract Expressionism",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/ja/essays/abstract-expressionism",
+        "kind": "history"
+      }
+    ]
+  },
+  {
+    "id": "T371",
+    "slug": "ss27-herringbone-denim-print",
+    "title": "縦落ちを、別の布へ移す\nH.CHICOとH.MORLEY",
+    "deck": "デニムの色と、リネンの手触りを切り分ける。",
+    "category": "DRESS / 着る",
+    "context": "デニムとリネンの表面",
+    "model": "H.CHICO",
+    "season": "SS27",
+    "item": "h-chico-ss27",
+    "place": "米国・日本",
+    "period": "2027年春夏",
+    "eras": [
+      "2020s"
+    ],
+    "regions": [
+      {
+        "id": "us",
+        "name": "米国",
+        "role": "背景・デザイン参照"
+      },
+      {
+        "id": "jp",
+        "name": "日本",
+        "role": "企画・制作"
+      }
+    ],
+    "tags": [
+      "SS27",
+      "デニム",
+      "リネン",
+      "プリント",
+      "ヘリンボーン"
+    ],
+    "opening": "遠目にデニム、近くでは麻。27SSのH.CHICOとH.MORLEYは、デニムの見覚えだけを別の布に引っ越させた。",
+    "opening_refs": [
+      "F01",
+      "F02"
+    ],
+    "sections": [
+      {
+        "id": "cloth",
+        "title": "デニムは、まず織った布。",
+        "paragraphs": [
+          "米国国立公園局の織物解説では、ジーンズ用の典型的なデニムは、藍で染めた経糸と白い緯糸を使う綿の綾織り。布を見るとき、色は表面に載せた絵だけでなく、どちらの糸がどれだけ表に現れるかでも決まる。",
+          "だから、布の種類とその布に見える模様をいったん分けると、今回の服が何を引き継ぎ、何を手放したかを言い分けやすい。"
+        ],
+        "fact_ids": [
+          "F03"
+        ]
+      },
+      {
+        "id": "transfer",
+        "title": "着込んだ面を、最初から持っている。",
+        "paragraphs": [
+          "ブランドは古いデニムの表面を大型スキャンで捉え、リネンのヘリンボーンに刷っている。H.MORLEYでは縦方向の色落ちや擦れを写すのに対し、プリントを受け止める麻にはフシや織りのむらがある。先にあった布の時間と、いま触れる生地の表情が別々に重なる。",
+          "後から生まれる着用痕と、最初から載っている色落ちは同じものではない。印刷された濃淡を「持ち主が履いた年数」の証拠として読むことはできない。"
+        ],
+        "fact_ids": [
+          "F01",
+          "F02"
+        ]
+      },
+      {
+        "id": "set",
+        "title": "上下で並べると、線が二方向に走る。",
+        "paragraphs": [
+          "ロコジャケットのH.CHICOとフリスコトラウザーのH.MORLEYは、同じ考え方を上と下で見られる組み合わせ。濃淡が引く縦線と、織り目が折り返す斜めの線のうち、どちらが先に読めるか。写真を引きで見た後、寄りの画像へ移ると違いを追いやすい。"
+        ],
+        "fact_ids": [
+          "F01",
+          "F02"
+        ]
+      }
+    ],
+    "closing": "似ているのは表情で、同じではないのは成り立ち。服に落とした「古さ」を、服そのものの年齢と取り違えないで見たい。",
+    "bridge_title": "ワークの輪郭、麻の地。",
+    "bridge": "H.CHICOはロコジャケット、H.MORLEYはフリスコトラウザー。ワークウェアの輪郭と、プリントを受け止める地の違いを同時に見られる。",
+    "bridge_refs": [
+      "F01",
+      "F02"
+    ],
+    "boundary": "古いデニムの個体、擦れの由来、着用後の風合いは未確認。実着して得た感想ではない。",
+    "product_title": "ワークの輪郭、麻の地。",
+    "product_paragraphs": [
+      "判断が分かれそうなのは、写真で見える大胆な濃淡と、近づいたときの麻の存在感。色名だけで選ぶより、離れて見てから手に取ってみたい。"
+    ],
+    "product_refs": [
+      "F01",
+      "F02"
+    ],
+    "status": "ready",
+    "editorialCredit": "NICENESSness 編集",
+    "publishedAt": "2026-12-04",
+    "modifiedAt": "2026-12-04",
+    "products": [
+      {
+        "id": "h-chico-ss27",
+        "model": "H.CHICO",
+        "season": "SS27",
+        "number": "NN-2501B19",
+        "url": "https://www.niceness.jp/ja/products/h-chico-ss27",
+        "retained": "ロコジャケットの形式。",
+        "changed": "リネンのヘリンボーンにデニムの表情を移す。",
+        "factRefs": [
+          "F01"
+        ]
+      },
+      {
+        "id": "h-morley-ss27",
+        "model": "H.MORLEY",
+        "season": "SS27",
+        "number": "NN-2503T19",
+        "url": "https://www.niceness.jp/ja/products/h-morley-ss27",
+        "retained": "1950年代のワークパンツを手がかりにする。",
+        "changed": "クラシカルなトラウザーの構造を加え、麻の地に縦落ちを刷る。",
+        "factRefs": [
+          "F02"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "H.CHICO",
+        "title": "H.CHICO · SS27",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/h-chico-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "H.MORLEY",
+        "title": "H.MORLEY · SS27",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/h-morley-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "H01",
+        "title": "Weaving Patterns",
+        "publisher": "U.S. National Park Service",
+        "url": "https://home.nps.gov/articles/000/weaving-patterns.htm",
+        "kind": "history"
+      }
+    ]
+  },
+  {
+    "id": "T372",
+    "slug": "ss27-stamos-lateef-two-fronts",
+    "title": "前を一つに決めない\nSTAMOSとLATEEF",
+    "deck": "裏返すTシャツ、前後を選べるスウェット。",
+    "category": "DRESS / 着る",
+    "context": "丸胴と二つの着方",
+    "model": "STAMOS",
+    "season": "SS27",
+    "item": "stamos-ss27",
+    "place": "米国・日本",
+    "period": "1940年代／2027年春夏",
+    "eras": [
+      "1940s",
+      "2020s"
+    ],
+    "regions": [
+      {
+        "id": "us",
+        "name": "米国",
+        "role": "背景・デザイン参照"
+      },
+      {
+        "id": "jp",
+        "name": "日本",
+        "role": "企画・制作"
+      }
+    ],
+    "tags": [
+      "SS27",
+      "丸胴",
+      "スウェット",
+      "リバーシブル",
+      "ダブルフロント"
+    ],
+    "opening": "服の前には普通、着る前から目印がある。ボタンか、首の深さか、タグ。27SSのSTAMOSとLATEEFは、前を間違えて着るという発想そのものを、少し揺らしてくる。",
+    "opening_refs": [
+      "F01",
+      "F02"
+    ],
+    "sections": [
+      {
+        "id": "tube",
+        "title": "二枚に見えるが、一つの筒。",
+        "paragraphs": [
+          "STAMOSはTシャツ二着分の長さを取った丸胴の天竺を使う。ブランドによると、一つの筒をねじり、折り重ねて二重の身頃にする。筒の二つの部分は別の色に染めてある。",
+          "色が違うTシャツを二枚重ねたようでも、始まりは一枚の編地。ねじりは洗濯の失敗で後から出たものではなく、最初から服の形に組み込まれている。"
+        ],
+        "fact_ids": [
+          "F01"
+        ]
+      },
+      {
+        "id": "neck",
+        "title": "向きを決めるのは、首まわり。",
+        "paragraphs": [
+          "LATEEFはアズマ編み機の丸胴裏毛を使い、Vとクルーを反対側に置いたダブルフロント。古いスウェットから取った長いリブとは対照的に、どちらを正面とするかは着る人が選べる。杢に溶け込むヘリンボーンは織り柄ではなくプリントだ。",
+          "首元にシャツの襟を出したい日と、首回りを一枚で閉じたい日。同じ身頃でも、変えたいのは色とは限らない。"
+        ],
+        "fact_ids": [
+          "F02"
+        ]
+      },
+      {
+        "id": "compare",
+        "title": "裏返すことと、後ろを前にすること。",
+        "paragraphs": [
+          "STAMOSは裏表を返して見せる色を選ぶ。LATEEFは前後を入れ替えて首の線を選ぶ。どちらも二通りだが、変わるのは別の部位。たとえばクローゼットに一枚足すなら、足りないのが配色なのか、重ね着の入口なのかで答えが違う。"
+        ],
+        "fact_ids": [
+          "F01",
+          "F02"
+        ]
+      }
+    ],
+    "closing": "着方を増やすとは、オプションを足して複雑にすることだけではない。前を決める場所を一つ減らすと、着る動作はかえって単純になる。",
+    "bridge_title": "丸胴を、二通りの衣服に使う。",
+    "bridge": "STAMOSは身頃の表裏、LATEEFは首の前後。まぎらわしい二種類の「両面」を、構造で見分けたい。",
+    "bridge_refs": [
+      "F01",
+      "F02"
+    ],
+    "boundary": "着用時の厚み、断熱性、洗濯後の変化は検証していない。前後と裏表を混同しない。",
+    "product_title": "丸胴を、二通りの衣服に使う。",
+    "product_paragraphs": [
+      "写真での見分け方は、まず衿ぐり。二色の表裏を選ぶSTAMOSと、衿の形を選ぶLATEEFでは、試着時に二通りを試す意味が違う。"
+    ],
+    "product_refs": [
+      "F01",
+      "F02"
+    ],
+    "status": "ready",
+    "editorialCredit": "NICENESSness 編集",
+    "publishedAt": "2026-12-04",
+    "modifiedAt": "2026-12-04",
+    "products": [
+      {
+        "id": "stamos-ss27",
+        "model": "STAMOS",
+        "season": "SS27",
+        "number": "NN-4201J19",
+        "url": "https://www.niceness.jp/ja/products/stamos-ss27",
+        "retained": "丸胴天竺のTシャツ。",
+        "changed": "二色に染め分け、ねじって二重のリバーシブルへ。",
+        "factRefs": [
+          "F01"
+        ]
+      },
+      {
+        "id": "lateef-ss27",
+        "model": "LATEEF",
+        "season": "SS27",
+        "number": "NN-0901J19",
+        "url": "https://www.niceness.jp/ja/products/lateef-ss27",
+        "retained": "1940年代のスウェットを参照した長いリブ。",
+        "changed": "Vとクルーを前後に置き、杢にヘリンボーンを刷る。",
+        "factRefs": [
+          "F02"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "STAMOS",
+        "title": "STAMOS · SS27",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/stamos-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "LATEEF",
+        "title": "LATEEF · SS27",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/lateef-ss27",
+        "kind": "brand"
+      }
+    ],
+    "relatedStorySlugs": [
+      "d-pomona-double-front-chambray-pullover"
+    ]
+  },
+  {
+    "id": "T373",
+    "slug": "ss27-yuto-kudo-polaroid",
+    "title": "撮ったあと、すぐ見えるのに\n工藤佑斗とポラロイドの27SS",
+    "deck": "服を一枚の写真にすることと、写真を一枚の物にすること。",
+    "category": "DRESS / 着る",
+    "context": "インスタント写真とルックブック",
+    "model": "P.MAXIM",
+    "season": "SS27",
+    "item": "p-maxim-ss27",
+    "place": "米国・日本",
+    "period": "1940〜70年代／2027年春夏",
+    "eras": [
+      "1940s",
+      "1970s",
+      "2020s"
+    ],
+    "regions": [
+      {
+        "id": "us",
+        "name": "米国",
+        "role": "背景・デザイン参照"
+      },
+      {
+        "id": "jp",
+        "name": "日本",
+        "role": "企画・制作"
+      }
+    ],
+    "tags": [
+      "SS27",
+      "写真",
+      "ポラロイド",
+      "工藤佑斗"
+    ],
+    "opening": "画面で見るルックは、何枚でも滑らかに送れる。ところが、工藤佑斗が撮影した27SSのビジュアルはポラロイドだという。同じ「一枚」でも、フィルムから像が現れる時間と、出来上がった画像をスクロールする時間は違う。",
+    "opening_refs": [
+      "F01",
+      "F02"
+    ],
+    "sections": [
+      {
+        "id": "wait",
+        "title": "早く見えることと、待たないこと。",
+        "paragraphs": [
+          "米国化学会の歴史資料によると、最初のポラロイド機Model 95が発売されたのは1948年。1972年発売のSX-70では、現像に必要な仕組みを一枚のフィルムにまとめた。どちらも撮影と確認の距離を縮めた一方で、押した瞬間に完成画像が画面へ出る仕組みではない。",
+          "その短い待ち時間を思い出すと、被写体の服だけでなく、像がどのように現れたのかにも目が向く。"
+        ],
+        "fact_ids": [
+          "F03"
+        ]
+      },
+      {
+        "id": "places",
+        "title": "街を写した仕事と、服を見せる仕事。",
+        "paragraphs": [
+          "NICENESSが公開している工藤の「Way of life in Silver Lake」は、土地と暮らしを表題に取った写真の仕事。一方、「Abstract Presence」はメンズとウィメンズのコレクションとして並ぶ。作者が同じでも、前者の街と後者の服を同じ記録として読む必要はない。",
+          "今回、服のつくりを知りたいなら商品ページを見る方が早い。ルックで見たいのは、布が人の姿勢や余白の中へ入ったとき、商品単体の画像では拾えない何が残るかだ。"
+        ],
+        "fact_ids": [
+          "F01",
+          "F04"
+        ]
+      },
+      {
+        "id": "contrast",
+        "title": "プリントと写真は、同じ偶然ではない。",
+        "paragraphs": [
+          "たとえばP.MAXIMの飛沫は、型と加工を重ねて得た布の表情。その服を写すときには、姿勢、光、服のひだが別の条件として加わる。どちらにも「たまたまそう見える」部分がありそうだが、一方は服づくり、もう一方は撮影の話。ここを混ぜない方が、どちらの仕事も面白い。"
+        ],
+        "fact_ids": [
+          "F02",
+          "F05"
+        ]
+      }
+    ],
+    "closing": "ルックと物撮りを往復して、どこまでが服にあり、どこからが写真にあるのかを見る。それだけでも、スクロールの速度は少し落ちる。",
+    "bridge_title": "服には残る柄、写真にだけ残る見え方。",
+    "bridge": "P.MAXIMの着色抜染は服そのものの工程。色や質感の厳密な確認には、ルックだけではなく商品説明や実物も参照したい。",
+    "bridge_refs": [
+      "F05"
+    ],
+    "boundary": "撮影者と撮影媒体は展示会報道による。使用機種・フィルム、すべての掲載画像の撮影工程、展示内容は確認していない。 記事に写真は転載せず、公式ルックを出典から参照できる。",
+    "product_title": "服には残る柄、写真にだけ残る見え方。",
+    "product_paragraphs": [
+      "飛沫の成り立ちについてはP.MAXIMの商品情報と別記事を参照。この記事では、同じ服の見え方が写真によって変わる点を扱う。"
+    ],
+    "product_refs": [
+      "F05"
+    ],
+    "status": "ready",
+    "editorialCredit": "NICENESSness 編集",
+    "publishedAt": "2026-12-04",
+    "modifiedAt": "2026-12-04",
+    "products": [
+      {
+        "id": "p-maxim-ss27",
+        "model": "P.MAXIM",
+        "season": "SS27",
+        "number": "NN-2102B19",
+        "url": "https://www.niceness.jp/ja/products/p-maxim-ss27",
+        "retained": "日常着のブルゾン型。",
+        "changed": "ギャバジンに着色抜染を重ねる。",
+        "factRefs": [
+          "F05"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "B01",
+        "title": "Abstract Presence",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/collection-detail/ss27-collection",
+        "kind": "brand"
+      },
+      {
+        "id": "R01",
+        "title": "2027年春夏 展示会取材",
+        "publisher": "FASHIONSNAP",
+        "url": "https://www.fashionsnap.com/article/2026-06-10/niceness-27ss/",
+        "kind": "reporting"
+      },
+      {
+        "id": "H01",
+        "title": "Edwin Land and Instant Photography",
+        "publisher": "American Chemical Society",
+        "url": "https://www.acs.org/education/whatischemistry/landmarks/land-instant-photography.html",
+        "kind": "history"
+      },
+      {
+        "id": "B02",
+        "title": "Way of life in Silver Lake",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/project-detail/way-of-life-in-silver-lake-by-yuto-kudo",
+        "kind": "brand"
+      },
+      {
+        "id": "P.MAXIM",
+        "title": "P.MAXIM · SS27",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/p-maxim-ss27",
+        "kind": "brand"
+      }
+    ]
+  },
+  {
+    "status": "ready",
+    "season": "SS27",
+    "editorialCredit": "NICENESSness 編集",
+    "publishedAt": "2026-12-04",
+    "modifiedAt": "2026-12-04",
+    "id": "T374",
+    "slug": "single-panel-buffalo-leather-haden-lang-ss27",
+    "regions": [
+      {
+        "id": "jp",
+        "name": "日本",
+        "role": "商品の製造表示"
+      },
+      {
+        "id": "us",
+        "name": "米国",
+        "role": "比較資料の着用地・LANGの文化的着想源"
+      }
+    ],
+    "eras": [
+      "1930s",
+      "1940s",
+      "1950s",
+      "1960s",
+      "1970s",
+      "2020s"
+    ],
+    "tags": [
+      "SS27",
+      "バッファロー革",
+      "フライトジャケット",
+      "ウエストバッグ",
+      "一枚革"
+    ],
+    "category": "MAKE / つくる",
+    "model": "HADEN",
+    "item": "haden-ss27",
+    "title": "革を足さずに、形をつくる\nHADENとLANGの一枚革",
+    "deck": "フライトジャケットは切り込みで、腰のバッグは立体成形で。",
+    "place": "米国・日本",
+    "period": "1930〜70年代／2027年春夏",
+    "context": "一枚革：切り込みと立体成形",
+    "opening": "革のジャケットと革のバッグ。並べただけなら、色味の似た、別々の品に見える。27SSのHADENとLANGに共通するのは、革の種類だけではない。ポケットや肩に切り込みを入れる上着と、平たい一枚をふくらませる袋。別の部品を足せそうな場所から考え始めると、両者のつくりの違いが見えてくる。",
+    "opening_refs": [
+      "F02",
+      "F03"
+    ],
+    "sections": [
+      {
+        "id": "flight",
+        "title": "まず着る人の服だった。",
+        "paragraphs": [
+          "米国空軍博物館が紹介するA-2の一例は、1937年にヒューバート・ゼムキへ支給されたもの。館の記録によれば、1941年にも航空機の実演時に着用された。型の名だけでは見えない、受け取った人と着た時間まで残っている。",
+          "一方、NICENESSがHADENの説明で挙げるのは1950〜60年代のA-2。この博物館資料はそれより前の作例で、原型探しの答えではない。比較するとしたら、年代を埋めるためではなく、現在の上着が何を変えたのかを見分けるために使いたい。"
+        ],
+        "fact_ids": [
+          "F01",
+          "F02"
+        ]
+      },
+      {
+        "id": "cut",
+        "title": "肩とポケットに、革を増やさない。",
+        "paragraphs": [
+          "HADENではポケットとエポーレットを、一枚革に切り込みを入れて構成するという。まず肩に目をやり、それからポケットの口へ。どこまでが身頃の一部で、どこから別の構造に見えるか。切り込みは革を減らす操作なのに、そこから別の部位が現れる。",
+          "なお、商品説明の「一枚」はこの構造を指す。ジャケット全体を一枚革で仕立てたと読むと、何を残し、どこを変えたのか、かえって大事な違いが見えなくなる。"
+        ],
+        "fact_ids": [
+          "F02"
+        ]
+      },
+      {
+        "id": "volume",
+        "title": "袋の厚みは、境目を増やさずに。",
+        "paragraphs": [
+          "LANGは1950〜70年代の米国のモーターサイクル文化が着想源。革の切り替えや部品を抑え、一枚革を立体に成形する。HADENが平面に切れ目を入れて部位をつくるなら、LANGは一枚の面に奥行きを与える。こちらで見たいのは、袋の正面より、ふくらみが側面へ回り込むところだ。",
+          "二品とも、ブランドはタンニン鞣しのあとに少量のクロムで再鞣ししたとする。同じ説明が添えられていても、使い道は違う。肩で革が折れる服と、腰で小物を包む袋。工程の名だけで同じ手ざわりや経年変化を期待するより、それぞれがどこで曲がるかを見てみたい。"
+        ],
+        "fact_ids": [
+          "F03",
+          "F04"
+        ]
+      }
+    ],
+    "closing": "革ものを前にすると、まず表面の艶を見てしまう。HADENとLANGでは、一歩引いて線の終わりを探す方がおもしろい。線が切れ目で止まるのか、面がそのまま奥へ回るのか。同じ素材を選んだ意味が、そこで二つに分かれる。",
+    "bridge_title": "一枚から、二つの形。",
+    "bridge": "HADENは切り込みをポケットと肩に使い、LANGは立体成形で袋のふくらみをつくる。同じベビーバッファローの革を、上着と袋でどう扱い分けたかが見どころ。",
+    "bridge_refs": [
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "boundary": "博物館所蔵のA-2は構造を考える比較資料で、NICENESSが当該個体を直接参照したかは確認できない。革の原産地も商品情報からは特定しない。",
+    "product_title": "どこから部品に見えるか。",
+    "product_paragraphs": [
+      "HADENの写真なら肩とポケット、LANGなら袋の曲面から見る。公式の素材欄はいずれも表革をバッファローとし、日本製と表示する。"
+    ],
+    "product_refs": [
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "products": [
+      {
+        "id": "haden-ss27",
+        "model": "HADEN",
+        "season": "SS27",
+        "number": "NN-0601B19",
+        "url": "https://www.niceness.jp/ja/products/haden-ss27",
+        "retained": "1950〜60年代のA-2の意匠。",
+        "changed": "一枚革への切り込みでポケットとエポーレットを構成。",
+        "factRefs": [
+          "F02",
+          "F04"
+        ]
+      },
+      {
+        "id": "lang-ss27",
+        "model": "LANG",
+        "season": "SS27",
+        "number": "NN-5101A19",
+        "url": "https://www.niceness.jp/ja/products/lang-ss27",
+        "retained": "1950〜70年代の米国モーターサイクル文化への参照。",
+        "changed": "切り替えと部品を抑えた一枚革の立体成形。",
+        "factRefs": [
+          "F03",
+          "F04"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "B01",
+        "title": "NICENESS HADEN Product",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/haden-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "B02",
+        "title": "NICENESS LANG Product",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/lang-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "H01",
+        "title": "Col. Hubert “Hub” Zemke",
+        "publisher": "National Museum of the United States Air Force",
+        "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196175/col-hubert-hub-zemke/",
+        "kind": "history"
+      }
+    ]
+  },
+  {
+    "status": "ready",
+    "season": "SS27",
+    "editorialCredit": "NICENESSness 編集",
+    "publishedAt": "2026-12-04",
+    "modifiedAt": "2026-12-04",
+    "id": "T375",
+    "slug": "raglan-and-folded-waist-abrams-albarn-ss27",
+    "regions": [
+      {
+        "id": "jp",
+        "name": "日本",
+        "role": "商品の製造表示"
+      },
+      {
+        "id": "us",
+        "name": "米国",
+        "role": "比較資料：海軍の作業服"
+      }
+    ],
+    "eras": [
+      "1940s",
+      "1950s",
+      "1960s",
+      "2020s"
+    ],
+    "tags": [
+      "SS27",
+      "ラグラン",
+      "カバーオール",
+      "チノ",
+      "タック",
+      "コットン"
+    ],
+    "category": "DRESS / 着る",
+    "model": "ABRAMS",
+    "item": "abrams-ss27",
+    "title": "肩で流し、腰で折る\nABRAMSとALBARNの綿の服",
+    "deck": "使い慣れた仕事着の輪郭を、二つの異なる構造から見直す。",
+    "place": "米国・日本",
+    "period": "1940〜60年代／2027年春夏",
+    "context": "肩と腰から考える服の量",
+    "opening": "ワークジャケットにチノパン。あまりに見慣れた組み合わせだから、色だけ見て通り過ぎてしまいそうだ。ABRAMSとALBARNを並べて見るときは、色より肩と腰に目を置きたい。上は袖が肩へ流れ、下は腰の布を畳む。ゆとりがどこから始まるかで、いつもの服の輪郭が変わる。",
+    "opening_refs": [
+      "F01",
+      "F02"
+    ],
+    "sections": [
+      {
+        "id": "old-khaki",
+        "title": "カーキの向こうに、仕事着がある。",
+        "paragraphs": [
+          "米海軍の1942〜43年の制服史には、将校と上等兵曹向けの綿のカーキ制服が、作業用の服として記録されている。ここでは色名の向こうに、何を着て働くかという当時の区分がある。今日の街着にあるカーキの印象を、そのまま昔へ持ち込むわけにはいかない。",
+          "ALBARNの公式説明は1940年代のミリタリーチノを挙げるが、軍種や型式は明示しない。海軍の作業服史は同時期を考える比較資料で、ALBARNが海軍の一型を再現した証拠ではない。"
+        ],
+        "fact_ids": [
+          "F03",
+          "F02"
+        ]
+      },
+      {
+        "id": "arm",
+        "title": "肩先を、袖だけの領分にしない。",
+        "paragraphs": [
+          "ABRAMSは1950〜60年代のワークウェアを手がかりにしたラグランのカバーオール。肩先で袖の輪郭を断つのではなく、袖から肩へ続く線をつくる。そのうえで、ブランドは立体感と量を追求したと説明する。肩線の位置を見てサイズ感を判断するいつもの癖から、少し離れて見たくなる服だ。",
+          "見るなら正面に加えて、腕を下ろした斜め横から。衿のそばから袖へ目を移すと、単に身幅を広くしたという説明では拾えない、肩から腕へ渡る量が見つかる。"
+        ],
+        "fact_ids": [
+          "F01"
+        ]
+      },
+      {
+        "id": "fold",
+        "title": "ウエストで畳んだ布が、脚へ降りる。",
+        "paragraphs": [
+          "ALBARNはウエストを畳んでタックをつくるという。腰の寸法だけでなく、畳んだ布がその下でどう開くかを見たい。ベルトで留める上端と、太ももの周りは、同じ大きさの問題ではないからだ。",
+          "どちらもコンパクトコットン糸を名に掲げるが、ALBARNで明記される生地はチノクロス。二品に同じ布を使ったと決めるより、肩を回る布と腰で折る布を見比べる方が役に立つ。加工で表現した古着らしさも、身体を包む輪郭とは一旦分けて見たい。"
+        ],
+        "fact_ids": [
+          "F02",
+          "F04"
+        ]
+      }
+    ],
+    "closing": "どちらも「ゆとりのある服」と片づけられる。でも、肩先を横切る量と、腰で畳んでから下へ逃がす量は違う。上下を同じ日に着るかどうかより、手持ちの服にない線がどちらにあるか。その見分け方が、この二着から得られる。",
+    "bridge_title": "肩のラグラン、腰のタック。",
+    "bridge": "ABRAMSでは袖と肩がつながるところ、ALBARNではウエストの布が開くところ。それぞれ別の位置から輪郭を変えている。",
+    "bridge_refs": [
+      "F01",
+      "F02"
+    ],
+    "boundary": "ABRAMSとALBARNの公式説明から、同じ織地、セットアップ指定、具体的な軍服の型番は確認できない。着用時の落ち方は、体格やサイズ選択でも変わる。",
+    "product_title": "試着で見るなら。",
+    "product_paragraphs": [
+      "ABRAMSは肩から袖、ALBARNは腰から太ももの線を、正面と横から。両品の公式素材表示は綿で、製造表示は日本。"
+    ],
+    "product_refs": [
+      "F01",
+      "F02",
+      "F04"
+    ],
+    "products": [
+      {
+        "id": "abrams-ss27",
+        "model": "ABRAMS",
+        "season": "SS27",
+        "number": "NN-1202B19",
+        "url": "https://www.niceness.jp/ja/products/abrams-ss27",
+        "retained": "1950〜60年代のワークウェアの佇まい。",
+        "changed": "ラグラン袖を使い、肩から袖へ続く立体的な輪郭を構成。",
+        "factRefs": [
+          "F01",
+          "F04"
+        ]
+      },
+      {
+        "id": "albarn-ss27",
+        "model": "ALBARN",
+        "season": "SS27",
+        "number": "NN-1201T19",
+        "url": "https://www.niceness.jp/ja/products/albarn-ss27",
+        "retained": "1940年代のミリタリーチノへの参照。",
+        "changed": "ウエストを畳んだタックと、コンパクトコットン糸のチノクロス。",
+        "factRefs": [
+          "F02",
+          "F04"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "B01",
+        "title": "NICENESS ABRAMS Product",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/abrams-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "B02",
+        "title": "NICENESS ALBARN Product",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/albarn-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "H01",
+        "title": "Uniforms of the U.S. Navy 1942–1943",
+        "publisher": "Naval History and Heritage Command",
+        "url": "https://www.history.navy.mil/content/history/nhhc/browse-by-topic/heritage/uniforms-and-personal-equipment/uniforms-1942-1943.html",
+        "kind": "history"
+      }
+    ]
+  },
+  {
+    "status": "ready",
+    "season": "SS27",
+    "editorialCredit": "NICENESSness 編集",
+    "publishedAt": "2026-12-04",
+    "modifiedAt": "2026-12-04",
+    "id": "T376",
+    "slug": "macrame-stripe-air-a-romeo-ss27",
+    "regions": [
+      {
+        "id": "in",
+        "name": "インド",
+        "role": "手織り・商品の製造表示"
+      },
+      {
+        "id": "nl",
+        "name": "オランダ",
+        "role": "マクラメの応用例：デザイン"
+      }
+    ],
+    "eras": [
+      "1940s",
+      "1990s",
+      "2020s"
+    ],
+    "tags": [
+      "SS27",
+      "マクラメ",
+      "リネン",
+      "手織り",
+      "オープンカラー",
+      "ボーダー"
+    ],
+    "category": "MAKE / つくる",
+    "model": "A.ROMEO",
+    "item": "a-romeo-ss27",
+    "title": "縞のあいだに、空気を着る\nA.ROMEOのマクラメ",
+    "deck": "七色の糸だけでなく、糸がない場所から読む夏のシャツ。",
+    "place": "インド・オランダ",
+    "period": "1940年代／1995年の比較作例／2027年春夏",
+    "context": "マクラメ、結び目と空隙",
+    "opening": "遠くから見た縞は、色と色を分ける線だ。布地の寄り写真に目を移すと、今度は糸の間が気になる。27SSのA.ROMEOは七色のリネン糸を織り合わせたボーダー。NICENESSの説明でいうマクラメも、色とは別にこの布を読む入口になる。",
+    "opening_refs": [
+      "F01",
+      "F03"
+    ],
+    "sections": [
+      {
+        "id": "knot",
+        "title": "糸を並べるだけでは、できない間。",
+        "paragraphs": [
+          "ゲティ研究所の用語集では、マクラメを布をつくる技法のうち「結ぶ」技法に分類している。ブランドがA.ROMEOに使う「手織り」という説明と、マクラメの技法を用いるという説明は、同じ言葉ではない。",
+          "「七色」と聞くとつい色数を数えたくなる。ここでは、それと逆に色のない場所を見たい。柄の幅を変えるのではなく、糸の間隔やその向こうにある影が、縞の見え方を変えうるからだ。実物で見るなら、明るい場所で布の裏へ手を入れてみる。"
+        ],
+        "fact_ids": [
+          "F01",
+          "F03"
+        ]
+      },
+      {
+        "id": "chair",
+        "title": "結びは、椅子にもなる。",
+        "paragraphs": [
+          "マクラメの用途をシャツから離れて考えると、ニューヨーク近代美術館にあるマルセル・ワンダースの《Knotted Chair》（1995年）が面白い。紐を手で結んで型にかぶせ、樹脂で固めた椅子。布のような網目を持ちながら、人が座る立体に変えている。",
+          "シャツは椅子のように固める服ではない。二つをつなぐのは作り方の一致ではなく、結び目の間をどう扱うかという見方だ。椅子では網目を残したまま形を固定し、A.ROMEOではブランドがその空隙に通気性を見いだしている。"
+        ],
+        "fact_ids": [
+          "F04"
+        ]
+      },
+      {
+        "id": "pocket",
+        "title": "透ける布に、仕事着のポケット。",
+        "paragraphs": [
+          "服の形は1940年代のシャツを参照したボックス型で、両胸にホームベース型のポケットが付く。ブランドはこのポケットをワークシャツ由来と説明する。見慣れた衿とポケットの上に、糸の間が見える布を置く。その組み合わせが、リゾートの開襟にも作業着にも寄り切らない。",
+          "素材欄は身頃をリネン、背ヨークを綿と分ける。後ろ姿まで見るなら、柄の名前から服全体を判断せず、どの部位にどの素材が置かれたかを確かめたい。"
+        ],
+        "fact_ids": [
+          "F01",
+          "F02"
+        ]
+      }
+    ],
+    "closing": "夏のシャツを選ぶとき、「涼しそう」は色や薄さだけでも感じられる。A.ROMEOでは、糸がどこで結ばれ、あいだにどれだけ余白が見えるか。同じボーダーを見るのでも、少し近づいてからの方が話が始まる。",
+    "bridge_title": "工芸になりすぎない、開襟と二つの胸ポケット。",
+    "bridge": "A.ROMEOはインドで手織りされた七色のリネンの布を、箱型の開襟シャツに仕立てる。両胸のポケットだけを見ると仕事着の線が残る。",
+    "bridge_refs": [
+      "F01",
+      "F02"
+    ],
+    "boundary": "所蔵作品は結びを考える比較資料で、A.ROMEOが直接参照したかは確認できない。マクラメ技法の具体的な適用箇所や原料産地は公開仕様からは特定しない。",
+    "product_title": "身頃と背ヨークの素材は別。",
+    "product_paragraphs": [
+      "公式素材欄は身頃をリネン100％、背ヨークを綿100％と表示する。縞に目を奪われたら、前の胸ポケットと後ろの切り替えも見てほしい。"
+    ],
+    "product_refs": [
+      "F01",
+      "F02"
+    ],
+    "products": [
+      {
+        "id": "a-romeo-ss27",
+        "model": "A.ROMEO",
+        "season": "SS27",
+        "number": "NN-3801Y19",
+        "url": "https://www.niceness.jp/ja/products/a-romeo-ss27",
+        "retained": "1940年代の箱型シルエットとワークシャツ由来の胸ポケット。",
+        "changed": "インドで手織りされた七色のリネンのボーダーに、マクラメの技法を用いる。",
+        "factRefs": [
+          "F01",
+          "F02"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "B01",
+        "title": "NICENESS A.ROMEO Product",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/a-romeo-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "H01",
+        "title": "Macrame (technique), AAT 300053636",
+        "publisher": "Getty Research Institute",
+        "url": "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=clay&subjectid=300053636",
+        "kind": "history"
+      },
+      {
+        "id": "H02",
+        "title": "Marcel Wanders. Knotted Chair. 1995",
+        "publisher": "The Museum of Modern Art",
+        "url": "https://www.moma.org/collection/works/3586",
+        "kind": "history"
+      }
+    ],
+    "relatedStorySlugs": [
+      "romeo-deadstock-light-blue-shirt"
+    ]
+  }
+]

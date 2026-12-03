@@ -1,0 +1,266 @@
+{
+  "version": "SS27-1",
+  "recordedOn": "2026-12-04",
+  "scope": "新規7記事。既存記事と既存のリリース記録は変更しない。",
+  "articles": [
+    {
+      "topicId": "T370",
+      "facts": [
+        {
+          "id": "F01",
+          "sourceIds": [
+            "B01"
+          ],
+          "claim": "27SSの題はAbstract Presence。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F02",
+          "sourceIds": [
+            "P.MAXIM"
+          ],
+          "claim": "レーヨン綿交織、スクリーン着色抜染の積層とスプレーフェード。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F03",
+          "sourceIds": [
+            "ROTHKO"
+          ],
+          "claim": "糸の風合いと番手を変えたジャカードチェック。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F04",
+          "sourceIds": [
+            "H01"
+          ],
+          "claim": "抽象表現主義の身振り的な絵画と色面の比較。",
+          "kind": "historical_fact"
+        }
+      ],
+      "sourceClaimsSha256": "d4a469fcee5b2fc5485391f763641880095268af8bf69e7ce4647859793926cb",
+      "storySha256": "0bbd1fd04e2a6f5fc21cba5730244604fcb03336b47cad13b5607f0de7f4cc65"
+    },
+    {
+      "topicId": "T371",
+      "facts": [
+        {
+          "id": "F01",
+          "sourceIds": [
+            "H.CHICO"
+          ],
+          "claim": "ロコジャケット。ヴィンテージデニムの表面をスキャンしリネンヘリンボーンへプリント。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F02",
+          "sourceIds": [
+            "H.MORLEY"
+          ],
+          "claim": "フリスコトラウザー。縦落ち・擦れをプリントしリネンのフシや織りむらを重ねる。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F03",
+          "sourceIds": [
+            "H01"
+          ],
+          "claim": "デニムの例は藍色の経糸と白い緯糸による綿綾織り。",
+          "kind": "historical_fact"
+        }
+      ],
+      "sourceClaimsSha256": "8086cc7314bddd48248c948a7f75b88a350f65995c9140e9aa1b30c8c1e7a00e",
+      "storySha256": "5460564e31fde2f95e2f5fc6def12397453969e35e12b9a1582100b37078d43a"
+    },
+    {
+      "topicId": "T372",
+      "facts": [
+        {
+          "id": "F01",
+          "sourceIds": [
+            "STAMOS"
+          ],
+          "claim": "二着分の丸胴を捻って重ねた二重身頃。染め分けたリバーシブル。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F02",
+          "sourceIds": [
+            "LATEEF"
+          ],
+          "claim": "アズマ丸胴裏毛。1940年代参照。Vとクルーのダブルフロント、杢へのヘリンボーンプリント。",
+          "kind": "brand_statement"
+        }
+      ],
+      "sourceClaimsSha256": "c0ecbb2212aa69d923b959a65561acaf9854e19f3ab462b21329ad3e236643bd",
+      "storySha256": "b9699befcc16375d9e241eed797d7217cde89f394025f5c29896b7cbfbc810fc"
+    },
+    {
+      "topicId": "T373",
+      "facts": [
+        {
+          "id": "F01",
+          "sourceIds": [
+            "B01"
+          ],
+          "claim": "27SSメンズ・ウィメンズのルック。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F02",
+          "sourceIds": [
+            "R01"
+          ],
+          "claim": "展示会取材にて、工藤佑斗がポラロイドで撮影と報道。",
+          "kind": "reported_fact"
+        },
+        {
+          "id": "F03",
+          "sourceIds": [
+            "H01"
+          ],
+          "claim": "Model 95発売は1948年、総合フィルムのSX-70発売は1972年。",
+          "kind": "historical_fact"
+        },
+        {
+          "id": "F04",
+          "sourceIds": [
+            "B02"
+          ],
+          "claim": "工藤佑斗によるSilver Lakeの写真企画。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F05",
+          "sourceIds": [
+            "P.MAXIM"
+          ],
+          "claim": "着色抜染とフェードが服の表情を形成。",
+          "kind": "brand_statement"
+        }
+      ],
+      "sourceClaimsSha256": "392ef127f6c671a52c80c5c8c149a14577c72d58b919e6ee1c81810907cc61b2",
+      "storySha256": "2340bbe742efadafdd18db6ef04d4d1fdfb96c513fc4f5aee88e3cd1958e78e0"
+    },
+    {
+      "topicId": "T374",
+      "facts": [
+        {
+          "id": "F01",
+          "kind": "history",
+          "sourceIds": [
+            "H01"
+          ],
+          "claim": "米国空軍博物館の掲載例は1937年に支給され、1941年に航空機実演で着用された。"
+        },
+        {
+          "id": "F02",
+          "kind": "brand_statement",
+          "sourceIds": [
+            "B01"
+          ],
+          "claim": "HADENは1950〜60年代のA-2を参照し、一枚革への切り込みでポケットとエポーレットを構成する。"
+        },
+        {
+          "id": "F03",
+          "kind": "brand_statement",
+          "sourceIds": [
+            "B02"
+          ],
+          "claim": "LANGは1950〜70年代の米国モーターサイクル文化に着想を得て、部品・切り替えを抑え、革一枚を立体成形する。"
+        },
+        {
+          "id": "F04",
+          "kind": "brand_statement",
+          "sourceIds": [
+            "B01",
+            "B02"
+          ],
+          "claim": "両品とも表革がバッファローの日本製。説明はタンニン鞣し後に少量のクロムによる再鞣しを記す。"
+        }
+      ],
+      "sourceClaimsSha256": "26fda847f72077e5e1def19b9bed2ead5cf83331cb0042376a58865bd2513668",
+      "storySha256": "85c0b3db71a77d66ebe7f16893719a48758e9e9e7e84a21315bad39cd17b8547"
+    },
+    {
+      "topicId": "T375",
+      "facts": [
+        {
+          "id": "F01",
+          "kind": "brand_statement",
+          "sourceIds": [
+            "B01"
+          ],
+          "claim": "ABRAMSは1950〜60年代のワークウェアを参照するラグランのカバーオール。コンパクトコットン糸を用い、着込んだような加工も施す。"
+        },
+        {
+          "id": "F02",
+          "kind": "brand_statement",
+          "sourceIds": [
+            "B02"
+          ],
+          "claim": "ALBARNは1940年代のミリタリーチノに着想を得て、ウエストを畳んだタックを設けた。コンパクトコットン糸のチノクロスを用いる。"
+        },
+        {
+          "id": "F03",
+          "kind": "history",
+          "sourceIds": [
+            "H01"
+          ],
+          "claim": "米海軍の1942〜43年の制服史は作業服章に将校・上等兵曹向けの綿のカーキ制服を記録する。"
+        },
+        {
+          "id": "F04",
+          "kind": "brand_statement",
+          "sourceIds": [
+            "B01",
+            "B02"
+          ],
+          "claim": "いずれも日本製で、ABRAMSの身頃と内側ポケット、ALBARNの素材欄はいずれも綿100％。"
+        }
+      ],
+      "sourceClaimsSha256": "5c68ce1f3a1a701b9fcefe42d0d8ef6bbad60530b8f48f74d495b94630891689",
+      "storySha256": "d8c849a848a1895b8855ceccc65899f917c4d08b53d12467937654fa0df4d0cb"
+    },
+    {
+      "topicId": "T376",
+      "facts": [
+        {
+          "id": "F01",
+          "kind": "brand_statement",
+          "sourceIds": [
+            "B01"
+          ],
+          "claim": "A.ROMEOのボーダーはインドの職人がリネン糸七色で手織りし、マクラメの技法を採った。商品ページはインド製と表示する。"
+        },
+        {
+          "id": "F02",
+          "kind": "brand_statement",
+          "sourceIds": [
+            "B01"
+          ],
+          "claim": "1940年代のシャツを参考にした箱型と、ワークシャツ由来の胸ポケット。身頃はリネン100％、背ヨークは綿100％。"
+        },
+        {
+          "id": "F03",
+          "kind": "history",
+          "sourceIds": [
+            "H01"
+          ],
+          "claim": "ゲティAATはマクラメを結びによる布構成の技法に分類する。"
+        },
+        {
+          "id": "F04",
+          "kind": "history",
+          "sourceIds": [
+            "H02"
+          ],
+          "claim": "MoMA所蔵のKnotted Chair（1995年）は、マクラメを応用し、手で結んだ紐を型にかけ、樹脂で硬化させた椅子。"
+        }
+      ],
+      "sourceClaimsSha256": "c0b01ff277ff91143881240b46aab4066e9b5bb378012e8b6f69f79cc30a84c3",
+      "storySha256": "5803453b231dc03a3ab036f574505ff4d30f4e693ae7b466cdc9093f6e56b516"
+    }
+  ]
+}

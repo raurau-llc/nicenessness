@@ -1,8 +1,8 @@
 ---
 import {journalOrder} from '../lib/journal-order.mjs';
-import Page from '../layouts/Page.astro';import Card from '../components/Card.astro';import {articles} from '../lib/data';
+import Page from '../layouts/Page.astro';import Card from '../components/Card.astro';import {articles,ss27Stories} from '../lib/data';
 ---
-<Page><section class="masthead"><div class="edition"><span>THE STORIES BEHIND WHAT WE WEAR</span><span>服と暮らしをめぐるジャーナル</span></div><h1>NICENESS<span>ness</span></h1><p>いいもののいいところ<br /><span lang="en">Why good is good.</span></p></section><div class="section-line"><span>THE EDIT</span><span>着る。運ぶ。つくる。</span></div><section class="editorial-grid" aria-label="注目の記事">{journalOrder(articles, 20260913).map((a,i)=><Card article={a} lead={i===0}/>)}</section><div class="journeys"><a href="/atlas/"><span>01 / ATLAS</span><h2>土地をめぐる。</h2><p>地図から、暮らしのある場所へ ↗</p></a><a href="/eras/"><span>02 / THROUGH TIME</span><h2>時代をめぐる。</h2><p>かたちに残る、時間をたどる ↗</p></a><a href="/materials/"><span>03 / MATERIALS</span><h2>素材をたどる。</h2><p>繊維と革、その場所と仕事へ ↗</p></a></div></Page>
+<Page><section class="masthead"><div class="edition"><span>THE STORIES BEHIND WHAT WE WEAR</span><span>服と暮らしをめぐるジャーナル</span></div><h1>NICENESS<span>ness</span></h1><p>いいもののいいところ<br /><span lang="en">Why good is good.</span></p></section>{ss27Stories.length>0&&<section class="ss27-callout" aria-label="2027年春夏特集"><div><p class="eyebrow">2027 SPRING / SUMMER</p><h2>Abstract Presence</h2><p>飛沫を刷った服、縦落ちを写した麻。いつもの服が、少し違って見える。</p></div><a href="/ss27/">27SS特集を読む</a></section>}<div class="section-line"><span>THE EDIT</span><span>着る。運ぶ。つくる。</span></div><section class="editorial-grid" aria-label="注目の記事">{journalOrder(articles, 20260913).map((a,i)=><Card article={a} lead={i===0}/>)}</section><div class="journeys"><a href="/atlas/"><span>01 / ATLAS</span><h2>土地をめぐる。</h2><p>地図から、暮らしのある場所へ ↗</p></a><a href="/eras/"><span>02 / THROUGH TIME</span><h2>時代をめぐる。</h2><p>かたちに残る、時間をたどる ↗</p></a><a href="/materials/"><span>03 / MATERIALS</span><h2>素材をたどる。</h2><p>繊維と革、その場所と仕事へ ↗</p></a></div></Page>
 
 <script>
 import {journalOrder} from '../lib/journal-order.mjs';
@@ -25,3 +25,7 @@ if (grid) {
   grid.append(fragment);
 }
 </script>
+
+<style>
+.ss27-callout{display:flex;justify-content:space-between;align-items:end;gap:1.25rem;padding:1.5rem 0 1.75rem;margin-bottom:1rem;border-block:1px solid currentColor}.ss27-callout h2{font-size:clamp(1.7rem,4vw,3rem);margin:.25rem 0}.ss27-callout p{margin:.25rem 0}.ss27-callout a{white-space:nowrap;text-decoration:underline;text-underline-offset:.25em}@media(max-width:600px){.ss27-callout{align-items:start;flex-direction:column}}
+</style>
