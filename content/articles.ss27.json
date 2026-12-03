@@ -1033,5 +1033,918 @@
     "relatedStorySlugs": [
       "romeo-deadstock-light-blue-shirt"
     ]
+  },
+  {
+    "id": "T377",
+    "slug": "ss27-azuma-loopback",
+    "title": "裏はループ、表には薄い綾の柄\nRIVERSとP.RIVERSの丸胴裏毛",
+    "deck": "着古した気配と、織物の気配。二着のフーディを裏側から読む。",
+    "category": "DRESS / 着る",
+    "context": "裏毛の組織と表面加工",
+    "model": "RIVERS",
+    "season": "SS27",
+    "item": "rivers-ss27",
+    "place": "日本・米国",
+    "period": "1950〜60年代／2027年春夏",
+    "eras": [
+      "1950s",
+      "1960s",
+      "2020s"
+    ],
+    "regions": [
+      {
+        "id": "jp",
+        "name": "日本",
+        "role": "企画・製作"
+      },
+      {
+        "id": "us",
+        "name": "米国",
+        "role": "意匠の参照地域"
+      }
+    ],
+    "tags": [
+      "SS27",
+      "裏毛",
+      "丸胴",
+      "アズマ編み機",
+      "スウェット",
+      "プリント"
+    ],
+    "opening": "スウェットの表にヘリンボーンが見えたら、まず裏を見たい。27SSのP.RIVERSでは、斜めに折れ返す線は表に載せた柄で、裏は丸胴裏毛。同じくアズマ編み機で丸胴裏毛を編み立てたRIVERSには、長く着たように見せる別の手仕事がある。",
+    "opening_refs": [
+      "F01",
+      "F02"
+    ],
+    "sections": [
+      {
+        "id": "loop",
+        "title": "裏側に、小さな輪を残す。",
+        "fact_ids": [
+          "F03"
+        ],
+        "paragraphs": [
+          "裏毛の裏には、タオルのように糸の輪が並ぶ。衣料メーカーUnited Athleが示す代表的なつくりでは、表と裏の輪をつくる糸を中糸でつなぐ。タオル地を別に縫い付けるのではなく、一枚の編み地に表と裏で役目の違う糸を組み込む。裏起毛ではその輪を毛羽立たせる。裏を見て輪がまだ読めるかどうかは、スウェット同士を比べる手がかりになる。"
+        ]
+      },
+      {
+        "id": "tube",
+        "title": "丸胴は、服を縫う前の話でもある。",
+        "fact_ids": [
+          "F01",
+          "F02",
+          "F04",
+          "F05"
+        ],
+        "paragraphs": [
+          "丸胴は布を筒状に編むつくり。その筒を胴に用いるTシャツの例はあるが、今回の公式説明はあくまで素材を丸胴裏毛としている。完成したフーディの脇に接ぎ目がないという意味まで読み込まない方がいい。",
+          "スタイレム瀧定大阪にもアズマ編み機による丸胴裏毛の例がある。円筒状の編み地を考える手がかりになるが、NICENESSの生地を納めた会社だと示す資料ではない。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "同じ綿の身頃に、違う表情を。",
+        "fact_ids": [
+          "F01",
+          "F02"
+        ],
+        "paragraphs": [
+          "身頃はどちらも綿100％。RIVERSは手加工で着込んだ風合いをつくる。P.RIVERSは杢グレーにヘリンボーンを薄く刷る。編み目をジグザグに変えたのではなく、柄を表に置く。リブも同じではない。RIVERSは綿だけ、P.RIVERSはポリウレタンが5％入る。",
+          "肩と袖へジャケットの発想を入れる点は共通する。ふっくら見える表面だけで判断せず、袖が身頃にどうつながるかを見ると、フーディの輪郭に何を足したかが分かりやすい。"
+        ]
+      }
+    ],
+    "closing": "手に取れるなら、裾をめくってループ、脇で接ぎ目、最後に肩の線。表のムードと服の構造は、同じ順番で見えてくるとは限らない。",
+    "bridge_title": "編み地は裏側から、仕上げは表から。",
+    "bridge": "RIVERSは着込んだような手加工、P.RIVERSは杢に沈む薄い柄。綿の丸胴裏毛という共通点と、見せ方の違いを読み比べる。",
+    "bridge_refs": [
+      "F01",
+      "F02"
+    ],
+    "boundary": "編立工場、糸番手、生地の同一性、完成品の脇の縫製は不明。使用・洗濯後の風合いは未検証。",
+    "product_title": "編み地は裏側から、仕上げは表から。",
+    "product_paragraphs": [
+      "RIVERSは着込んだような手加工、P.RIVERSは杢に沈む薄い柄。綿の丸胴裏毛という共通点と、見せ方の違いを読み比べる。",
+      "ジャケットの仕様を取り入れ、綿の丸胴裏毛に手加工で着古した表情を出す。"
+    ],
+    "product_refs": [
+      "F01",
+      "F02"
+    ],
+    "status": "ready",
+    "editorialCredit": "NICENESSness 編集",
+    "publishedAt": "2026-12-04",
+    "modifiedAt": "2026-12-04",
+    "products": [
+      {
+        "id": "rivers-ss27",
+        "model": "RIVERS",
+        "season": "SS27",
+        "number": "NN-0802J19",
+        "retained": "1960年代の米国フーディを参照。",
+        "changed": "ジャケットの仕様を取り入れ、綿の丸胴裏毛に手加工で着古した表情を出す。",
+        "url": "https://www.niceness.jp/ja/products/rivers-ss27",
+        "factRefs": [
+          "F01"
+        ]
+      },
+      {
+        "id": "p-rivers-ss27",
+        "model": "P.RIVERS",
+        "season": "SS27",
+        "number": "NN-0902J19",
+        "retained": "1950〜60年代を思わせるフーディの輪郭。",
+        "changed": "杢グレーへヘリンボーンを薄く刷り、肩から袖に立体をつくる。",
+        "url": "https://www.niceness.jp/ja/products/p-rivers-ss27",
+        "factRefs": [
+          "F02"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "F01",
+        "title": "RIVERS · SS27",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/rivers-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "F02",
+        "title": "P.RIVERS · SS27",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/p-rivers-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "F03",
+        "title": "生地の種類｜編み物の基礎知識",
+        "publisher": "United Athle",
+        "url": "https://united-athle.jp/ua/column/knit01/",
+        "kind": "maker"
+      },
+      {
+        "id": "F04",
+        "title": "Tシャツの横割りと丸胴",
+        "publisher": "United Athle",
+        "url": "https://united-athle.jp/ua/column/tshirt_body/",
+        "kind": "maker"
+      },
+      {
+        "id": "F05",
+        "title": "AZUMA丸胴裏毛14寸",
+        "publisher": "STYLEM FABRIC STORE",
+        "url": "https://jp.stylemfabrics.com/products/08500256140",
+        "kind": "maker"
+      }
+    ],
+    "relatedStorySlugs": [
+      "ss27-stamos-lateef-two-fronts"
+    ]
+  },
+  {
+    "id": "T378",
+    "slug": "ss27-ramie-ventile-weave",
+    "title": "糸の隙間から読む、綿とラミーのベンタイル\nWILLIEとBLIND",
+    "deck": "英国の古い布を参照した二着を、素材名ではなく糸の間隔から見る。",
+    "category": "DRESS / 着る",
+    "context": "綿とラミーの高密度織り",
+    "model": "WILLIE",
+    "season": "SS27",
+    "item": "willie-ss27",
+    "place": "日本・英国",
+    "period": "1950年代／2027年春夏",
+    "eras": [
+      "1950s",
+      "2020s"
+    ],
+    "regions": [
+      {
+        "id": "jp",
+        "name": "日本",
+        "role": "企画・製作"
+      },
+      {
+        "id": "uk",
+        "name": "英国",
+        "role": "意匠の参照地域"
+      }
+    ],
+    "tags": [
+      "SS27",
+      "ラミー",
+      "コットン",
+      "高密度織り",
+      "ベンタイル"
+    ],
+    "opening": "入口は、ブルゾンのフックではなく、フックの間に見える布だ。WILLIEの身頃もBLINDの生地も、綿67％、ラミー33％。NICENESSは1950年代の英国軍のラミーベンタイルを手がかりに、二種の糸を高密度に織ったと説明する。片方は襟にフードをしまう短い上着、もう片方は四つの大きなポケットを持つパンツ。",
+    "opening_refs": [
+      "F01",
+      "F02"
+    ],
+    "sections": [
+      {
+        "id": "density",
+        "title": "密度は、厚さと同じではない。",
+        "fact_ids": [
+          "F03",
+          "F04"
+        ],
+        "paragraphs": [
+          "マンチェスター・メトロポリタン大学の公開資料に出る古典的な例は、長い繊維の綿を密に織った布。水に触れると綿繊維が膨らみ、織り目の隙間が狭くなる。興味深いのは、布をただ厚くする話ではなく、水が通る空間を繊維と織り方で変える点だ。",
+          "一方、Ventileのメーカー仕様表を見ると、綿100％の布同士でも番手、織り組織、耐水圧に違いがある。ベンタイルと聞いただけで、厚さも性能も分かったことにはならない。"
+        ]
+      },
+      {
+        "id": "ramie",
+        "title": "33％のラミーで、何が変わるのか。",
+        "fact_ids": [
+          "F01",
+          "F02",
+          "F05"
+        ],
+        "paragraphs": [
+          "メトロポリタン美術館はラミーを茎から取り出す繊維、綿を種子につく繊維とし、ラミーが日本の夏着物や韓国の夏の韓服にも用いられたことを紹介している。ただし、夏服の連想から、この上着も涼しいと決めるのは早い。",
+          "混率と、経糸・緯糸のどちらへ使ったかは別の情報。公式説明にあるのは二種類の糸を高密度に織ったことまでで、この生地の感触や防風のうち、ラミーがどれほど効いているかは切り分けられない。"
+        ]
+      },
+      {
+        "id": "crease",
+        "title": "前身頃と膝、布が曲がる場所を比べる。",
+        "fact_ids": [
+          "F01",
+          "F02"
+        ],
+        "paragraphs": [
+          "上着ならフックを閉めて前身頃を、パンツなら膝を曲げた折れ目を見たい。平らな布見本より、着たときにどこが曲がり、どこに線が残るかの方が、同じ組成を二つの形にした面白さが分かる。",
+          "WILLIEの取扱い案内には、摩擦でチョークマークが出やすいとある。BLINDには仕上げで古びた表情を加えたという説明がある。買う前からある風合いと、摩擦で見える跡も、分けて見ると面白い。"
+        ]
+      }
+    ],
+    "closing": "素材名に戻るより、どんな隙間を残す布なのかを考える。服を閉じ、膝を曲げる。そのとき見える線は、混率の数字だけには表れない。",
+    "bridge_title": "同じ混率を、上と下で見る。",
+    "bridge": "WILLIEとBLINDは綿67％・ラミー33％で、どちらも綿とラミーの高密度織り。上着の風防とパンツの曲がり方を別々に見たい。",
+    "bridge_refs": [
+      "F01",
+      "F02"
+    ],
+    "boundary": "綿100％の古典例は比較資料。27SSの経緯糸の配置・糸密度・耐水圧、商標Ventile®の生地採用は未確認。防風・透湿はBLINDのブランド説明で、防水を示す実測はない。",
+    "product_title": "同じ混率を、上と下で見る。",
+    "product_paragraphs": [
+      "WILLIEとBLINDは綿67％・ラミー33％で、どちらも綿とラミーの高密度織り。上着の風防とパンツの曲がり方を別々に見たい。",
+      "綿・ラミーの高密度織りを短丈、内蔵フードの形へ。"
+    ],
+    "product_refs": [
+      "F01",
+      "F02"
+    ],
+    "status": "ready",
+    "editorialCredit": "NICENESSness 編集",
+    "publishedAt": "2026-12-04",
+    "modifiedAt": "2026-12-04",
+    "products": [
+      {
+        "id": "willie-ss27",
+        "model": "WILLIE",
+        "season": "SS27",
+        "number": "NN-0702B19",
+        "retained": "米国のデッキフック上着とマウンテンパーカを参照。",
+        "changed": "綿・ラミーの高密度織りを短丈、内蔵フードの形へ。",
+        "url": "https://www.niceness.jp/ja/products/willie-ss27",
+        "factRefs": [
+          "F01"
+        ]
+      },
+      {
+        "id": "blind-ss27",
+        "model": "BLIND",
+        "season": "SS27",
+        "number": "NN-0703T19",
+        "retained": "前後に大きなポケットを置くユーティリティ型。",
+        "changed": "同じ混率の高密度織りを使い、製品に古びた風合いを与える。",
+        "url": "https://www.niceness.jp/ja/products/blind-ss27",
+        "factRefs": [
+          "F02"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "F01",
+        "title": "WILLIE · SS27",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/willie-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "F02",
+        "title": "BLIND · SS27",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/blind-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "F03",
+        "title": "Functional Clothing, Chapter 4",
+        "publisher": "Manchester Metropolitan University",
+        "url": "https://e-space.mmu.ac.uk/619078/3/Functional%20Clothing%20Chapter%204%20BFinal%20Version.pdf#page=6",
+        "kind": "history"
+      },
+      {
+        "id": "F04",
+        "title": "Ventile Fabric Specifications",
+        "publisher": "Ventile",
+        "url": "https://ventile.co.uk/wp-content/uploads/2022/05/Ventile-Sustainable-Spec-Sheet-May-2022.pdf#page=1",
+        "kind": "maker"
+      },
+      {
+        "id": "F05",
+        "title": "Plant Fibers: Exhibition Themes",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/exhibitions/listings/2016/plant-fibers/exhibition-themes",
+        "kind": "history"
+      }
+    ],
+    "relatedStorySlugs": [
+      "ss27-linen-ramie-denim-fade"
+    ]
+  },
+  {
+    "id": "T379",
+    "slug": "ss27-m-morley-basket-weave",
+    "title": "糸をひと束ずつ交差させる\nM.MORLEYのナナコ織り",
+    "deck": "スビンコットンの光沢とヘンプの張りを、一枚のキャンバスで見る。",
+    "category": "DRESS / 着る",
+    "context": "ナナコ織りとフリスコ型",
+    "model": "M.MORLEY",
+    "season": "SS27",
+    "item": "m-morley-ss27",
+    "place": "日本",
+    "period": "2027年春夏",
+    "eras": [
+      "2020s"
+    ],
+    "regions": [
+      {
+        "id": "jp",
+        "name": "日本",
+        "role": "企画・製作"
+      }
+    ],
+    "tags": [
+      "SS27",
+      "ナナコ織り",
+      "キャンバス",
+      "ヘンプ",
+      "コットン"
+    ],
+    "opening": "フリスコトラウザーでは、つい腰のポケットや脚の線に目が行く。27SSのM.MORLEYは、少し近づいて生地を見たい。ブランドが選んだのは、光沢のあるスビンコットンと、張りのあるヘンプを使ったナナコ織りのキャンバス。輪郭とは別に、表面の起伏にもワークパンツの見え方を変える余地がある。",
+    "opening_refs": [
+      "F01"
+    ],
+    "sections": [
+      {
+        "id": "basket",
+        "title": "一本ずつの格子を、束の格子へ。",
+        "fact_ids": [
+          "F02"
+        ],
+        "paragraphs": [
+          "もっとも単純な平織りでは、糸が一本ずつ、相手の糸の上、下とくぐる。ナナコ織りに相当するバスケット織りでは、複数本をまとめる。Cotton Incorporatedが示す代表的な2×2では、経糸二本と緯糸二本がそれぞれひと組になって交差する。平らな色面としてではなく、小さな升目が並ぶ布として見ると組織を想像しやすい。ただし、M.MORLEYの織りがこの図と同じ2×2かどうかは公表されていない。"
+        ]
+      },
+      {
+        "id": "suvin",
+        "title": "光沢と張りは、違う手がかり。",
+        "fact_ids": [
+          "F01",
+          "F03"
+        ],
+        "paragraphs": [
+          "インド農業研究評議会の資料では、Suvinは超長繊維の綿品種に分類される。品種が分かっても、この服の糸の太さや綿の原料産地まで特定できるわけではない。本体は綿53％、ヘンプ47％。腰裏の綿95％・絹5％、部分使いの牛革とは区別する。",
+          "照明を横から当てたとき、糸に沿う光の筋と、凹みへ落ちる細かい影を別々に探したい。色の違いだと思ったところが、織りの凹凸で変わって見えるかもしれない。"
+        ]
+      },
+      {
+        "id": "frisco",
+        "title": "フリスコという形を、布で読み比べる。",
+        "fact_ids": [
+          "F01",
+          "F04",
+          "F05"
+        ],
+        "paragraphs": [
+          "M.MORLEYは1950年代のフリスコトラウザーに、スラックスの構造を組み合わせたと公式は説明する。同じ27SSのH.MORLEYはリネンのヘリンボーンに古いデニムの面を刷った別品番。AW26のS.MORLEYも別品番で、シルク・綿の変則的なコーデュロイを使う。",
+          "Mなら糸の交差のまとまり、Hなら斜めの織り目と刷った濃淡、Sなら畝へと目を移す。同じフリスコを並べる意味は型紙の同一性を証明することではなく、布の表面を読み比べられることにある。"
+        ]
+      }
+    ],
+    "closing": "引きでワークパンツの輪郭を見て、寄りで布へ戻る。M.MORLEYなら、その往復の途中に、小さな升目を一つずつ見たくなる距離がある。",
+    "bridge_title": "ワークパンツの輪郭に、糸の束を並べる。",
+    "bridge": "M.MORLEYはスビンコットンとヘンプをナナコ織りにしたキャンバス。別のMORLEYとは、同じ品番ではなく素材を比べるために並べる。",
+    "bridge_refs": [
+      "F01",
+      "F04",
+      "F05"
+    ],
+    "boundary": "経・緯糸への素材の割り振り、組織の本数、糸番手、原料産地は未確認。実物の着用・洗濯比較は行っていない。",
+    "product_title": "ワークパンツの輪郭に、糸の束を並べる。",
+    "product_paragraphs": [
+      "M.MORLEYはスビンコットンとヘンプをナナコ織りにしたキャンバス。別のMORLEYとは、同じ品番ではなく素材を比べるために並べる。",
+      "綿53％・ヘンプ47％のナナコ織りキャンバス。"
+    ],
+    "product_refs": [
+      "F01",
+      "F04",
+      "F05"
+    ],
+    "status": "ready",
+    "editorialCredit": "NICENESSness 編集",
+    "publishedAt": "2026-12-04",
+    "modifiedAt": "2026-12-04",
+    "products": [
+      {
+        "id": "m-morley-ss27",
+        "model": "M.MORLEY",
+        "season": "SS27",
+        "number": "NN-1303T19",
+        "retained": "1950年代のフリスコを参照し、スラックスの構造を合わせる。",
+        "changed": "綿53％・ヘンプ47％のナナコ織りキャンバス。",
+        "url": "https://www.niceness.jp/ja/products/m-morley-ss27",
+        "factRefs": [
+          "F01"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "F01",
+        "title": "M.MORLEY · SS27",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/m-morley-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "F02",
+        "title": "Basic Woven Fabric Designs",
+        "publisher": "Cotton Incorporated",
+        "url": "https://cottonworks.com/learning-hub/weaving/basic-woven-fabric-designs/",
+        "kind": "maker"
+      },
+      {
+        "id": "F03",
+        "title": "Indian Agriculture after Independence",
+        "publisher": "Indian Council of Agricultural Research",
+        "url": "https://icar.gov.in/sites/default/files/2022-12/Indian-Agriculture-after-Independence.pdf#page=121",
+        "kind": "history"
+      },
+      {
+        "id": "F04",
+        "title": "H.MORLEY · SS27",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/h-morley-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "F05",
+        "title": "S.MORLEY · AW26",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/s-morley",
+        "kind": "brand"
+      }
+    ],
+    "relatedStorySlugs": [
+      "ss27-herringbone-denim-print",
+      "s-morley-silk-reverse-corduroy"
+    ]
+  },
+  {
+    "id": "T380",
+    "slug": "ss27-warp-weft-garment-dye",
+    "title": "混率の前に、糸が走る向きを見る\nD.MAUREENとD.TUCKER",
+    "deck": "ナイロンは経、リネンとシルクは緯。織って縫ったあとに色を入れる。",
+    "category": "DRESS / 着る",
+    "context": "経緯の素材配置と製品染め",
+    "model": "D.MAUREEN",
+    "season": "SS27",
+    "item": "d-maureen-ss27",
+    "place": "日本・英国・フランス・米国",
+    "period": "2027年春夏",
+    "eras": [
+      "2020s"
+    ],
+    "regions": [
+      {
+        "id": "jp",
+        "name": "日本",
+        "role": "企画・製作"
+      },
+      {
+        "id": "uk",
+        "name": "英国",
+        "role": "意匠の参照地域"
+      },
+      {
+        "id": "fr",
+        "name": "フランス",
+        "role": "意匠の参照地域"
+      },
+      {
+        "id": "us",
+        "name": "米国",
+        "role": "意匠の参照地域"
+      }
+    ],
+    "tags": [
+      "SS27",
+      "製品染め",
+      "リネン",
+      "シルク",
+      "ナイロン",
+      "織り"
+    ],
+    "opening": "リネン75％、シルク15％、ナイロン10％。この数字だけでは、布のどちらに何の糸が走っているかは分からない。27SSのD.MAUREENとD.TUCKERで、ブランドはナイロンを経、リネンとシルクを緯に使ったと明かしている。3種類を「混ぜた」と知ってからが面白い。",
+    "opening_refs": [
+      "F01",
+      "F02"
+    ],
+    "sections": [
+      {
+        "id": "directions",
+        "title": "縦と横で役割が違う。",
+        "fact_ids": [
+          "F01",
+          "F02",
+          "F03"
+        ],
+        "paragraphs": [
+          "経糸は織機に長手方向に張り、緯糸はそこを横切って入る。縦糸と横糸を別々に選べるから、3種類の繊維をどちらにも均等に混ぜる必要はない。混率は全体の量を教えてくれるが、向きや交差のしかたまでは教えない。",
+          "生地の寄りを見たあと、裾や前立てまで視線を伸ばすといい。目についた光沢や節を特定の糸のせいと決めつけるより、どの方向に連なるかを見る方が、写真から分かることに忠実だ。"
+        ]
+      },
+      {
+        "id": "dye",
+        "title": "布の段階でなく、服になってから。",
+        "fact_ids": [
+          "F01",
+          "F02",
+          "F04"
+        ],
+        "paragraphs": [
+          "公式がもう一つ明記するのは製品染め。業界の用語では、裁断して縫ったあとで服として染める工程を指す。経と緯の違いをつくるのは織るときで、色を入れるのは今回、服になってから。素材を選ぶことと染める時期は別の設計だ。",
+          "三つの繊維にどの染料をどう使ったかは資料にない。見える色むらがすべて繊維の染まり方の違いだともいえない。ただ、生地だけでなく縫い目のまわりも見ると、「製品として染める」意味を考える入口になる。"
+        ]
+      },
+      {
+        "id": "cut",
+        "title": "三つの素材を、二つの服で見比べる。",
+        "fact_ids": [
+          "F01",
+          "F02"
+        ],
+        "paragraphs": [
+          "D.MAUREENは英国のカバーオールを手がかりに、フランスのテーラリングを合わせたシャツ。D.TUCKERは米国のワークウェアと英国のハンティングウェアを参照する。仕様説明にある経・緯の構成と混率は揃うが、カバーオール型とカントリーシャツでは、布が肩や裾へ落ちる場所が違う。布の特徴を一着だけのシルエットから見誤らないための、ちょうどいい二着だ。"
+        ]
+      }
+    ],
+    "closing": "混率の次に聞きたいのは「どの糸が、どちら向きか」。さらに色が入る順番まで追うと、同じ混率という数字から見えてくるものが増える。",
+    "bridge_title": "縦にナイロン、横にリネンとシルク。",
+    "bridge": "D.MAUREENとD.TUCKERでは経緯の素材配置、混率、製品染めの記述が揃う。上着に近いカバーオール型とシャツ型で布の見え方を比較できる。",
+    "bridge_refs": [
+      "F01",
+      "F02"
+    ],
+    "boundary": "織り組織の詳細、染料・染め分けの工程、同じ反から裁ったかは未確認。温湿度や肌離れは着用試験していない。",
+    "product_title": "縦にナイロン、横にリネンとシルク。",
+    "product_paragraphs": [
+      "D.MAUREENとD.TUCKERでは経緯の素材配置、混率、製品染めの記述が揃う。上着に近いカバーオール型とシャツ型で布の見え方を比較できる。",
+      "経ナイロン、緯リネン・シルクの布を服にしてから染める。"
+    ],
+    "product_refs": [
+      "F01",
+      "F02"
+    ],
+    "status": "ready",
+    "editorialCredit": "NICENESSness 編集",
+    "publishedAt": "2026-12-04",
+    "modifiedAt": "2026-12-04",
+    "products": [
+      {
+        "id": "d-maureen-ss27",
+        "model": "D.MAUREEN",
+        "season": "SS27",
+        "number": "NN-3201B19",
+        "retained": "英国カバーオールと仏テーラリングを参照。",
+        "changed": "経ナイロン、緯リネン・シルクの布を服にしてから染める。",
+        "url": "https://www.niceness.jp/ja/products/d-maureen-ss27",
+        "factRefs": [
+          "F01"
+        ]
+      },
+      {
+        "id": "d-tucker-ss27",
+        "model": "D.TUCKER",
+        "season": "SS27",
+        "number": "NN-3202Y19",
+        "retained": "米ワークと英ハンティングを参照。",
+        "changed": "経緯配置と混率が揃う製品染め生地をカントリーシャツへ。",
+        "url": "https://www.niceness.jp/ja/products/d-tucker-ss27",
+        "factRefs": [
+          "F02"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "F01",
+        "title": "D.MAUREEN · SS27",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/d-maureen-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "F02",
+        "title": "D.TUCKER · SS27",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/d-tucker-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "F03",
+        "title": "Weaving Basics",
+        "publisher": "Cotton Incorporated",
+        "url": "https://cottonworks.com/learning-hub/weaving/weaving-basics/",
+        "kind": "maker"
+      },
+      {
+        "id": "F04",
+        "title": "Dyeing Booklet",
+        "publisher": "Cotton Incorporated",
+        "url": "https://cottonworks.com/wp-content/uploads/2018/01/Dyeing_Booklet.pdf#page=49",
+        "kind": "maker"
+      }
+    ]
+  },
+  {
+    "id": "T381",
+    "slug": "ss27-3ply-pique",
+    "title": "糸の三本と、布の畝は別の話\nC.KOONINGの織りピケ",
+    "deck": "糸を撚る段階と、布に起伏をつくる段階を分けてみる。",
+    "category": "DRESS / 着る",
+    "context": "三本撚りと織りピケ",
+    "model": "C.KOONING",
+    "season": "SS27",
+    "item": "c-kooning-ss27",
+    "place": "日本",
+    "period": "2027年春夏",
+    "eras": [
+      "2020s"
+    ],
+    "regions": [
+      {
+        "id": "jp",
+        "name": "日本",
+        "role": "企画・製作"
+      }
+    ],
+    "tags": [
+      "SS27",
+      "ピケ",
+      "撚糸",
+      "リネン",
+      "シルク",
+      "コットン"
+    ],
+    "opening": "一色の上着でも、平らな布より表情が深く見えることがある。C.KOONINGの公式説明に出てくるのは、リネン、シルク紬糸、綿を使った3ply糸と、畝の立つピケ。前者は糸をつくる話で、後者は布を織る話だ。",
+    "opening_refs": [
+      "F01",
+      "F02"
+    ],
+    "sections": [
+      {
+        "id": "ply",
+        "title": "三本は、布の三層ではない。",
+        "fact_ids": [
+          "F01",
+          "F02"
+        ],
+        "paragraphs": [
+          "Cotton Incorporatedの用語集で、撚り合わせた糸は、複数の単糸をまとめて一本にしたもの。3plyという言葉から分かるのは糸の構成であって、布が三枚重ねということではない。C.KOONINGはこの糸にリネン、シルク紬糸、コットンを挙げている。",
+          "公式の混率では、表地がリネン46％、綿29％、シルク25％。裏地は綿83％、シルク17％。三つの素材の糸を見ているとき、裏地まで一緒に数えない。艶の違いを見つけても、どの繊維がその箇所を作ったかは見ただけでは言い切れない。"
+        ]
+      },
+      {
+        "id": "ridge",
+        "title": "畝は、布に近づいたときの陰影。",
+        "fact_ids": [
+          "F01",
+          "F03"
+        ],
+        "paragraphs": [
+          "ミシシッピ・バレー・テキスタイル・ミュージアムの織物資料には、糸を渡して表面に段差を作るピケの構造例が残る。プリントではなく布が実際に起伏するので、影は光の向きで変わる。ポロシャツでよく聞く鹿の子という呼び方から、ジャケットまで編地と決めつけない方がいい。ここでブランドが示しているのは畝のあるオリジナルピケだ。"
+        ]
+      },
+      {
+        "id": "fit",
+        "title": "黒いジャケットなら、輪郭より先に寄ってみる。",
+        "fact_ids": [
+          "F01"
+        ],
+        "paragraphs": [
+          "色の差が小さい黒なら、寄りの写真で凹凸を見る。次に引きの写真で、前を開けたときにどこまで縦線が続くかを見てみる。糸の表情と、ジャケットの大きな線は違う距離で現れる。二つを同時に確かめようとするより、見る距離を変える方が、この服のよさを拾いやすい。"
+        ]
+      }
+    ],
+    "closing": "糸を三本にしたから畝ができた、と短く結ぶ必要はない。一本の糸をどう作り、その糸を布の上でどう動かしたか。順番を戻すほど、無地の奥行きが読みやすくなる。",
+    "bridge_title": "畝を織ったジャケット。",
+    "bridge": "C.KOONINGは三つの素材による3ply糸をピケに仕立てた。遠目で見えるシルエットと近くで見える凹凸を分けて見たい。",
+    "bridge_refs": [
+      "F01"
+    ],
+    "boundary": "糸番手、各単糸の配合、表裏の引き締め方や組織図は公式資料では確認できない。博物館のピケ例と同じ規格、または名称から特定の絵画を参照したとは断定しない。",
+    "product_title": "畝を織ったジャケット。",
+    "product_paragraphs": [
+      "C.KOONINGは三つの素材による3ply糸をピケに仕立てた。遠目で見えるシルエットと近くで見える凹凸を分けて見たい。",
+      "リネン・シルク紬糸・綿を使った3ply糸を畝のあるピケへ。"
+    ],
+    "product_refs": [
+      "F01"
+    ],
+    "status": "ready",
+    "editorialCredit": "NICENESSness 編集",
+    "publishedAt": "2026-12-04",
+    "modifiedAt": "2026-12-04",
+    "products": [
+      {
+        "id": "c-kooning-ss27",
+        "model": "C.KOONING",
+        "season": "SS27",
+        "number": "NN-2201B19",
+        "retained": "肩肘張らないジャケットの輪郭。",
+        "changed": "リネン・シルク紬糸・綿を使った3ply糸を畝のあるピケへ。",
+        "url": "https://www.niceness.jp/ja/products/c-kooning-ss27",
+        "factRefs": [
+          "F01"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "F01",
+        "title": "C.KOONING · SS27",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/c-kooning-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "F02",
+        "title": "Yarn Ply, Counts and Treatments",
+        "publisher": "Cotton Incorporated",
+        "url": "https://cottonworks.com/learning-hub/yarn-manufacturing/yarn-ply-counts-and-treatments/",
+        "kind": "maker"
+      },
+      {
+        "id": "F03",
+        "title": "Fabric Structure II",
+        "publisher": "Mississippi Valley Textile Museum",
+        "url": "https://hub.catalogit.app/mississippi-valley-textile-museum/folder/entry/fabric-structure-ii",
+        "kind": "collection"
+      }
+    ],
+    "relatedStorySlugs": [
+      "ss27-action-painting-color-field"
+    ]
+  },
+  {
+    "id": "T382",
+    "slug": "ss27-linen-ramie-denim-fade",
+    "title": "色落ちの下に、糸の節がある\nL.RODENのリネン・ラミーデニム",
+    "deck": "デニムに見える麻と、デニムに織った麻。27SSに並んだ二つを区別する。",
+    "category": "DRESS / 着る",
+    "context": "麻のデニムと製品での退色加工",
+    "model": "L.RODEN",
+    "season": "SS27",
+    "item": "l-roden-ss27",
+    "place": "日本",
+    "period": "2027年春夏",
+    "eras": [
+      "2020s"
+    ],
+    "regions": [
+      {
+        "id": "jp",
+        "name": "日本",
+        "role": "企画・製作"
+      }
+    ],
+    "tags": [
+      "SS27",
+      "デニム",
+      "リネン",
+      "ラミー",
+      "ネップ",
+      "フェード"
+    ],
+    "opening": "濃淡のある藍色だけを見ると、L.RODENもH.MORLEYも似た説明で済ませたくなる。しかしL.RODENの身頃はリネンとラミーを用いたデニム。H.MORLEYはリネンのヘリンボーンにデニムの見え方を刷った布だ。色の似方より、服になる前の表面が違う。",
+    "opening_refs": [
+      "F01",
+      "F02"
+    ],
+    "sections": [
+      {
+        "id": "fiber",
+        "title": "「麻」の一語に隠れる二つの繊維。",
+        "fact_ids": [
+          "F01"
+        ],
+        "paragraphs": [
+          "L.RODENの身頃はリネン50％、ラミー50％。ブランドは太いリネン糸にできる小さな節、ネップを表情の一つとしている。節は青の濃淡だけの問題ではない。凹凸だとすれば、正面から見た点は、斜めから光が当たったときには影にもなる。",
+          "身頃の配合に、補強の牛革は含めて考えない。原材料欄を読むと、同じ一着でも、見ている場所によって素材名が変わる。"
+        ]
+      },
+      {
+        "id": "finish",
+        "title": "退色を、服になってからつくる。",
+        "fact_ids": [
+          "F01",
+          "F03"
+        ],
+        "paragraphs": [
+          "もう一つの表情は、製品加工によるフェード。Cotton Incorporatedはデニム製品の仕上げに、着用で生まれるような濃淡を新品で作る手法があると説明している。L.RODENの加工方法まで資料は示さないが、「糸が節を持つこと」と「出来上がった服に濃淡を足すこと」は別の説明として読める。"
+        ]
+      },
+      {
+        "id": "look",
+        "title": "インディゴを確認するときは、ケア欄も。",
+        "fact_ids": [
+          "F01",
+          "F02"
+        ],
+        "paragraphs": [
+          "L.RODENのケア欄にはインディゴ染めと色移りへの注意がある。対してH.MORLEYはプリント部分の褪色や柄の個体差を知らせている。長く履いた顔に見えても扱い方は同じとは限らない。色だけで選びきれないとき、素材欄とケア欄を並べて読むと違いが具体的になる。"
+        ]
+      }
+    ],
+    "closing": "見た目がデニムらしいかどうかより、どの段階でその表情が生まれたかを見たい。節は糸から、濃淡は加工から。その二つが重なっているところに、L.RODENを別に読む意味がある。",
+    "bridge_title": "プリントではない、麻のデニム。",
+    "bridge": "L.RODENは太いリネン糸のネップと製品加工のフェード。フリスコ型のプリント品とは別の工程が、ペインターパンツの表情になる。",
+    "bridge_refs": [
+      "F01",
+      "F02"
+    ],
+    "boundary": "L.RODENの経緯それぞれの素材、織り密度、製品加工の処方や着用後の退色は確認できていない。インディゴの色移りは公式の注意であり実測ではない。",
+    "product_title": "プリントではない、麻のデニム。",
+    "product_paragraphs": [
+      "L.RODENは太いリネン糸のネップと製品加工のフェード。フリスコ型のプリント品とは別の工程が、ペインターパンツの表情になる。",
+      "リネン・ラミーのデニム。糸の節と製品加工による退色が重なる。"
+    ],
+    "product_refs": [
+      "F01",
+      "F02"
+    ],
+    "status": "ready",
+    "editorialCredit": "NICENESSness 編集",
+    "publishedAt": "2026-12-04",
+    "modifiedAt": "2026-12-04",
+    "products": [
+      {
+        "id": "l-roden-ss27",
+        "model": "L.RODEN",
+        "season": "SS27",
+        "number": "NN-0402T19",
+        "retained": "1950〜60年代のワークウェアを参考にしたペインター型。",
+        "changed": "リネン・ラミーのデニム。糸の節と製品加工による退色が重なる。",
+        "url": "https://www.niceness.jp/ja/products/l-roden-ss27",
+        "factRefs": [
+          "F01"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "F01",
+        "title": "L.RODEN · SS27",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/l-roden-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "F02",
+        "title": "H.MORLEY · SS27",
+        "publisher": "NICENESS",
+        "url": "https://www.niceness.jp/ja/products/h-morley-ss27",
+        "kind": "brand"
+      },
+      {
+        "id": "F03",
+        "title": "Garment Finishing",
+        "publisher": "Cotton Incorporated",
+        "url": "https://cottonworks.com/learning-hub/finishing/garment-finishing/",
+        "kind": "maker"
+      }
+    ],
+    "relatedStorySlugs": [
+      "ss27-herringbone-denim-print"
+    ]
   }
 ]

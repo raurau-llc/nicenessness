@@ -18,3 +18,14 @@ for(const a of season){
  for(const s of a.sources){assert(story.includes(s.url),'Published story cites '+s.title);}
 }
 console.log('SS27 feature, article links, source links, and no official-photo embeds checked.');
+
+for(const group of JSON.parse(readFileSync('content/ss27-archive.json','utf8'))){
+ for(const ref of group.links){
+  const escaped=ref.url.replaceAll('&','&amp;');
+  assert(feature.includes(escaped),'Missing reference in feature: '+ref.url);
+  if(group.storySlug){
+    const story=readFileSync(join(root,'stories',group.storySlug,'index.html'),'utf8');
+    assert(story.includes(escaped),'Missing reference in related story: '+ref.url);
+  }
+ }
+}

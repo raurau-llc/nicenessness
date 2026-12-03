@@ -1,11 +1,13 @@
 ---
 import Page from '../../layouts/Page.astro';
 import Card from '../../components/Card.astro';
+import SS27References from '../../components/SS27References.astro';
 import {ss27Stories} from '../../lib/data';
 const groups=[
- {title:'絵と、写真と。', label:'01 / IMAGE', ids:['T370','T373']},
- {title:'布が覚えていること。', label:'02 / SURFACE', ids:['T371','T376']},
- {title:'形を決める細部。', label:'03 / FORM', ids:['T374','T375','T372']},
+ {title:'糸から、布を読む。', label:'01 / FABRIC', ids:['T377','T378','T379','T380','T381','T382']},
+ {title:'絵と、写真と。', label:'02 / IMAGE', ids:['T370','T373']},
+ {title:'布が覚えていること。', label:'03 / SURFACE', ids:['T371','T376']},
+ {title:'形を決める細部。', label:'04 / FORM', ids:['T374','T375','T372']},
 ];
 ---
 <Page title="27SS特集｜Abstract Presence" description="NICENESS 2027年春夏を、抽象絵画、ポラロイド、リネン、革、日常着の構造から読む非公式特集。">
@@ -13,7 +15,7 @@ const groups=[
     <p class="eyebrow">2027 SPRING / SUMMER</p>
     <h1>Abstract Presence</h1>
     <p class="deck">飛沫を刷る。古い布の色だけを移す。革を足さずに、切り込みで形をつくる。27SSで気になるのは、見慣れた服に残る小さな違和感だ。</p>
-    <p>絵画を着るとは、絵柄の服を着ることだけではない。はじめの読み物は、飛沫を版で重ねたP.MAXIMと、格子の色を糸で揺らしたROTHKO。そこから、写真、布、袖や腰のつくりをたどる。</p>
+    <p>絵画を着るとは、絵柄の服を着ることだけではない。はじめの読み物は、飛沫を版で重ねたP.MAXIMと、格子の色を糸で揺らしたROTHKO。続く素材特集では裏毛のループ、ラミーと綿の密度、撚り糸から生まれるピケの陰影を読む。過去の品番は、ページ下の参照欄へ。</p>
     <p>2026年6月の展示会取材と、後に公開されたブランドのルック・個別商品ページを分けて参照した。記事は独立した読み物で、発売日や店頭在庫の案内ではない。</p>
     <ul>
       <li><a href="https://www.niceness.jp/ja/collection-detail/ss27-collection" rel="external">NICENESS公式ルック</a></li>
@@ -22,6 +24,7 @@ const groups=[
     </ul>
   </header>
   {groups.map(group=><section class="ss27-contents"><div class="section-line"><span>{group.label}</span><span>{group.title}</span></div><div class="card-grid">{group.ids.map(id=>ss27Stories.find(a=>a.id===id)).filter(Boolean).map(article=><Card article={article}/>)}</div></section>)}
+<SS27References />
 </Page>
 <style>
   .ss27-intro { margin-bottom: 3rem; }
