@@ -1,0 +1,94 @@
+---
+import Page from '../../layouts/Page.astro';
+import manifest from '../../../content/catalog.json';
+import archive from '../../../content/ss27-archive.json';
+import {articles} from '../../lib/data';
+import {buildProductCatalog} from '../../lib/product-catalog.mjs';
+const seasons=buildProductCatalog(manifest,articles,archive);
+---
+<Page title="NICENESS公式商品・品番索引" description="NICENESSの公式商品ページと、確認した品番、NICENESSnessの記事をシーズン別にたどる非公式索引。">
+  <header class="reading catalog-intro">
+    <p class="eyebrow">PRODUCT INDEX / UNOFFICIAL</p>
+    <h1>公式商品・品番索引</h1>
+    <p class="deck">商品名から品番へ。品番から、素材や形を掘り下げた記事へ。</p>
+    <p>27SSは確認時に公式Productsに掲載されていた商品ページを末尾まで採録しました。品番は個別ページで確認できたものだけ記載しています。過去シーズンは確認済みの参照先のみ掲載しており、掲載全件は未照合です。ルックや店頭在庫の一覧ではありません。</p>
+    <p><a href="/ss27/">27SS特集「Abstract Presence」へ</a></p>
+  </header>
+  <form class="filters" id="catalog-filters" hidden>
+    <label>シーズン<select name="season"><option value="">すべて</option>{seasons.map(s=><option value={s.season}>{s.season}</option>)}</select></label>
+    <label>商品名・品番・記事名<input name="query" type="search" placeholder="例：P.MAXIM、NN-…、リネン" /></label>
+    <label>記事・品番の状態<select name="status">
+      <option value="">すべて</option>
+      <option value="story">掲載記事あり</option>
+      <option value="related">参照記事あり</option>
+      <option value="no-article">記事リンクなし</option>
+      <option value="no-number">品番未確認</option>
+    </select></label>
+    <p id="catalog-result" role="status"></p>
+  </form>
+  {seasons.map(s=><section data-catalog-season={s.season} aria-labelledby={s.season}>
+    <h2 id={s.season}>{s.season}</h2>
+    <p><a href={s.url} rel="external">NICENESS公式商品一覧 ↗</a></p>
+    <p>{s.scope==='published-list-complete'?'公式掲載ページ':'確認済みの公式リンク'} {s.products.length}件 ・ 品番確認 {s.verified}件 ・ 掲載記事あり {s.covered}件{s.referenced>0?' ・ 参照記事あり '+s.referenced+'件':''}{s.scope==='partial'?'（公式総数未確認）':''}</p>
+    {s.products.length>0?<ul class="catalog-list">{s.products.map(p=><li data-row="" data-model={p.model??p.slug} data-slug={p.slug} data-number={p.number??''} data-story={p.stories.length>0?'1':'0'} data-related={p.related.length>0?'1':'0'} data-titles={[...p.stories,...p.related].map(a=>a.title).join(' ')}>
+      <div><a href={p.url} rel="external">{p.model??p.slug} ↗</a>{!p.model&&<small>（公式URL上の識別子）</small>}</div>
+      <div>{p.number??'品番未確認'}</div>
+      <div>
+        {p.stories.length>0&&<div><small>掲載記事</small>{p.stories.map(a=><a href={`/stories/${a.slug}/`}>{a.title}</a>)}</div>}
+        {p.related.length>0&&<div><small>参照記事</small>{p.related.map(a=><a href={`/stories/${a.slug}/`}>{a.title}</a>)}</div>}
+        {p.stories.length+p.related.length===0&&<small>記事リンクなし</small>}
+      </div>
+    </li>)}</ul>:<p>個別商品は未採録です。公式一覧から確認できます。</p>}
+  </section>)}
+</Page>
+<script>
+  import {normalizeCatalogQuery} from '../../lib/product-catalog.mjs';
+  const form=document.querySelector<HTMLFormElement>('#catalog-filters');
+  const status=document.querySelector('#catalog-result');
+  const sections=[...document.querySelectorAll<HTMLElement>('[data-catalog-season]')];
+  if(form&&status){
+    const apply=()=>{
+      const fields=new FormData(form);
+      const season=String(fields.get('season')??'');
+      const query=String(fields.get('query')??'').trim().split(/\s+/u).map(normalizeCatalogQuery).filter(Boolean);
+      const filter=String(fields.get('status')??'');
+      let total=0;
+      for(const section of sections){
+        const rows=[...section.querySelectorAll<HTMLElement>('[data-row]')];
+        let count=0;
+        for(const row of rows){
+          const d=row.dataset;
+          const haystack=normalizeCatalogQuery([d.model,d.slug,d.number,d.titles].join(' '));
+          const matchesStatus=!filter ||
+            (filter==='story'&&d.story==='1') ||
+            (filter==='related'&&d.related==='1') ||
+            (filter==='no-article'&&d.story==='0'&&d.related==='0') ||
+            (filter==='no-number'&&!d.number);
+          row.hidden=!(matchesStatus&&query.every(q=>haystack.includes(q)));
+          if(!row.hidden) count++;
+        }
+        section.hidden=!!((season&&season!==section.dataset.catalogSeason)||((query.length||filter)&&count===0));
+        if(!section.hidden)total+=count;
+      }
+      status.textContent=total?`表示商品：${total}件`:'条件に合う収録商品はありません。';
+    };
+    form.hidden=false;
+    form.addEventListener('input',apply);
+    form.addEventListener('submit',e=>e.preventDefault());
+    apply();
+  }
+</script>
+<style>
+  .catalog-intro { margin-bottom: 2rem; }
+  a { text-decoration: underline; text-underline-offset: .2em; }
+  .filters {display: flex; gap: 1rem; flex-wrap: wrap; padding-block: 1rem; border-block: 1px solid currentColor;}
+  .filters label {display:grid; gap:.25rem}
+  input, select {font:inherit; min-height:2.5rem; padding:.3rem; color:inherit; background:transparent; border:1px solid currentColor}
+  .catalog-list {list-style:none; padding:0}
+  .catalog-list li {display:grid; grid-template-columns:2fr 2fr 4fr; gap:.8rem; padding:.7rem 0; border-bottom:1px solid var(--line, #a89b85); overflow-wrap:anywhere}
+  .catalog-list li[hidden], .filters[hidden] {display:none}
+  .catalog-list small {display:block}
+  .catalog-list li > div:last-child a {display:block}
+  section {padding-block:1.5rem}
+  @media (max-width:600px){.catalog-list li {grid-template-columns:1fr 1fr}.catalog-list li > div:last-child {grid-column:1/-1}}
+</style>

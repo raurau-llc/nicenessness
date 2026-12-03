@@ -1,0 +1,900 @@
+[
+  {
+    "season": "SS27",
+    "url": "https://www.niceness.jp/ja/products-season/ss27-collection",
+    "scope": "published-list-complete",
+    "products": [
+      {
+        "slug": "haden-ss27",
+        "url": "https://www.niceness.jp/ja/products/haden-ss27",
+        "model": "HADEN",
+        "number": "NN-0601B19"
+      },
+      {
+        "slug": "abrams-ss27",
+        "url": "https://www.niceness.jp/ja/products/abrams-ss27",
+        "model": "ABRAMS",
+        "number": "NN-1202B19"
+      },
+      {
+        "slug": "albarn-ss27",
+        "url": "https://www.niceness.jp/ja/products/albarn-ss27",
+        "model": "ALBARN",
+        "number": "NN-1201T19"
+      },
+      {
+        "slug": "p-rivers-ss27",
+        "url": "https://www.niceness.jp/ja/products/p-rivers-ss27",
+        "model": "P.RIVERS",
+        "number": "NN-0902J19"
+      },
+      {
+        "slug": "lateef-ss27",
+        "url": "https://www.niceness.jp/ja/products/lateef-ss27",
+        "model": "LATEEF",
+        "number": "NN-0901J19"
+      },
+      {
+        "slug": "rivers-ss27",
+        "url": "https://www.niceness.jp/ja/products/rivers-ss27",
+        "model": "RIVERS",
+        "number": "NN-0802J19"
+      },
+      {
+        "slug": "naja-ss27",
+        "url": "https://www.niceness.jp/ja/products/naja-ss27",
+        "model": "NAJA",
+        "number": "NN-0801J19"
+      },
+      {
+        "slug": "lang-ss27",
+        "url": "https://www.niceness.jp/ja/products/lang-ss27",
+        "model": "LANG",
+        "number": "NN-5101A19"
+      },
+      {
+        "slug": "louise-ss27",
+        "url": "https://www.niceness.jp/ja/products/louise-ss27",
+        "model": "LOUISE",
+        "number": "NN-4801A19"
+      },
+      {
+        "slug": "antonin-ss27",
+        "url": "https://www.niceness.jp/ja/products/antonin-ss27",
+        "model": "ANTONIN",
+        "number": "NN-0301B19"
+      },
+      {
+        "slug": "artaud-ss27",
+        "url": "https://www.niceness.jp/ja/products/artaud-ss27",
+        "model": "ARTAUD",
+        "number": "NN-0302T19"
+      },
+      {
+        "slug": "c-garrison-ss27",
+        "url": "https://www.niceness.jp/ja/products/c-garrison-ss27",
+        "model": "C.GARRISON",
+        "number": "NN-2401B19"
+      },
+      {
+        "slug": "workman-ss27",
+        "url": "https://www.niceness.jp/ja/products/workman-ss27",
+        "model": "WORKMAN",
+        "number": "NN-2402T19"
+      },
+      {
+        "slug": "s-larry-ss27",
+        "url": "https://www.niceness.jp/ja/products/s-larry-ss27",
+        "model": "S.LARRY",
+        "number": "NN-3001B19"
+      },
+      {
+        "slug": "s-whitten-ss27",
+        "url": "https://www.niceness.jp/ja/products/s-whitten-ss27",
+        "model": "S.WHITTEN",
+        "number": "NN-3002T19"
+      },
+      {
+        "slug": "c-brice-ss27",
+        "url": "https://www.niceness.jp/ja/products/c-brice-ss27",
+        "model": "C.BRICE",
+        "number": "NN-1701B19"
+      },
+      {
+        "slug": "c-marden-ss27",
+        "url": "https://www.niceness.jp/ja/products/c-marden-ss27",
+        "model": "C.MARDEN",
+        "number": "NN-1702Y19"
+      },
+      {
+        "slug": "willing-ss27",
+        "url": "https://www.niceness.jp/ja/products/willing-ss27",
+        "model": "WILLING",
+        "number": "NN-2001K19"
+      },
+      {
+        "slug": "zip-ss27",
+        "url": "https://www.niceness.jp/ja/products/zip-ss27",
+        "model": "ZIP",
+        "number": "NN-5501A19"
+      },
+      {
+        "slug": "guston-ss27",
+        "url": "https://www.niceness.jp/ja/products/guston-ss27",
+        "model": "GUSTON",
+        "number": "NN-0201C19"
+      },
+      {
+        "slug": "heron-ss27",
+        "url": "https://www.niceness.jp/ja/products/heron-ss27",
+        "model": "HERON",
+        "number": "NN-0202T19"
+      },
+      {
+        "slug": "t-guston-ss27",
+        "url": "https://www.niceness.jp/ja/products/t-guston-ss27",
+        "model": "T.GUSTON",
+        "number": "NN-0203C19"
+      },
+      {
+        "slug": "t-heron-ss27",
+        "url": "https://www.niceness.jp/ja/products/t-heron-ss27",
+        "model": "T.HERON",
+        "number": "NN-0204T19"
+      },
+      {
+        "slug": "marcus-ss27",
+        "url": "https://www.niceness.jp/ja/products/marcus-ss27",
+        "model": "MARCUS",
+        "number": "NN-0101B19"
+      },
+      {
+        "slug": "rothko-ss27",
+        "url": "https://www.niceness.jp/ja/products/rothko-ss27",
+        "model": "ROTHKO",
+        "number": "NN-0102Y19"
+      },
+      {
+        "slug": "d-garrison-ss27",
+        "url": "https://www.niceness.jp/ja/products/d-garrison-ss27",
+        "model": "D.GARRISON",
+        "number": "NN-2303B19"
+      },
+      {
+        "slug": "d-reggie-ss27",
+        "url": "https://www.niceness.jp/ja/products/d-reggie-ss27",
+        "model": "D.REGGIE",
+        "number": "NN-2304T19"
+      },
+      {
+        "slug": "garrison-ss27",
+        "url": "https://www.niceness.jp/ja/products/garrison-ss27",
+        "model": "GARRISON",
+        "number": "NN-2301B19"
+      },
+      {
+        "slug": "reggie-ss27",
+        "url": "https://www.niceness.jp/ja/products/reggie-ss27",
+        "model": "REGGIE",
+        "number": "NN-2302T19"
+      },
+      {
+        "slug": "s-noland-ss27",
+        "url": "https://www.niceness.jp/ja/products/s-noland-ss27",
+        "model": "S.NOLAND",
+        "number": "NN-1802B19"
+      },
+      {
+        "slug": "s-kenneth-ss27",
+        "url": "https://www.niceness.jp/ja/products/s-kenneth-ss27",
+        "model": "S.KENNETH",
+        "number": "NN-1801Y19"
+      },
+      {
+        "slug": "church-ss27",
+        "url": "https://www.niceness.jp/ja/products/church-ss27",
+        "model": "CHURCH",
+        "number": "NN-0701B19"
+      },
+      {
+        "slug": "willie-ss27",
+        "url": "https://www.niceness.jp/ja/products/willie-ss27",
+        "model": "WILLIE",
+        "number": "NN-0702B19"
+      },
+      {
+        "slug": "blind-ss27",
+        "url": "https://www.niceness.jp/ja/products/blind-ss27",
+        "model": "BLIND",
+        "number": "NN-0703T19"
+      },
+      {
+        "slug": "benjamin-ss27",
+        "url": "https://www.niceness.jp/ja/products/benjamin-ss27",
+        "model": "BENJAMIN",
+        "number": "NN-1501B19"
+      },
+      {
+        "slug": "lauder-ss27",
+        "url": "https://www.niceness.jp/ja/products/lauder-ss27",
+        "model": "LAUDER",
+        "number": "NN-1502T19"
+      },
+      {
+        "slug": "saret-ss27",
+        "url": "https://www.niceness.jp/ja/products/saret-ss27",
+        "model": "SARET",
+        "number": "NN-3501J19"
+      },
+      {
+        "slug": "byars-ss27",
+        "url": "https://www.niceness.jp/ja/products/byars-ss27",
+        "model": "BYARS",
+        "number": "NN-3502J19"
+      },
+      {
+        "slug": "agnes-ss27",
+        "url": "https://www.niceness.jp/ja/products/agnes-ss27",
+        "model": "AGNES",
+        "number": "NN-3601J19"
+      },
+      {
+        "slug": "milton-ss27",
+        "url": "https://www.niceness.jp/ja/products/milton-ss27",
+        "model": "MILTON",
+        "number": "NN-3602J19"
+      },
+      {
+        "slug": "pelton-ss27",
+        "url": "https://www.niceness.jp/ja/products/pelton-ss27",
+        "model": "PELTON",
+        "number": "NN-3603J19"
+      },
+      {
+        "slug": "weldon-ss27",
+        "url": "https://www.niceness.jp/ja/products/weldon-ss27",
+        "model": "WELDON",
+        "number": "NN-5201A19"
+      },
+      {
+        "slug": "rushton-ss27",
+        "url": "https://www.niceness.jp/ja/products/rushton-ss27",
+        "model": "RUSHTON",
+        "number": "NN-1001B19"
+      },
+      {
+        "slug": "mclean-ss27",
+        "url": "https://www.niceness.jp/ja/products/mclean-ss27",
+        "model": "MCLEAN",
+        "number": "NN-1101B19"
+      },
+      {
+        "slug": "l-turrell-ss27",
+        "url": "https://www.niceness.jp/ja/products/l-turrell-ss27",
+        "model": "L.TURRELL",
+        "number": "NN-0401B19"
+      },
+      {
+        "slug": "l-roden-ss27",
+        "url": "https://www.niceness.jp/ja/products/l-roden-ss27",
+        "model": "L.RODEN",
+        "number": "NN-0402T19"
+      },
+      {
+        "slug": "l-crater-ss27",
+        "url": "https://www.niceness.jp/ja/products/l-crater-ss27",
+        "model": "L.CRATER",
+        "number": "NN-0403T19"
+      },
+      {
+        "slug": "f-turrell-ss27",
+        "url": "https://www.niceness.jp/ja/products/f-turrell-ss27",
+        "model": "F.TURRELL",
+        "number": "NN-0501B19"
+      },
+      {
+        "slug": "f-roden-ss27",
+        "url": "https://www.niceness.jp/ja/products/f-roden-ss27",
+        "model": "F.RODEN",
+        "number": "NN-0502T19"
+      },
+      {
+        "slug": "f-crater-ss27",
+        "url": "https://www.niceness.jp/ja/products/f-crater-ss27",
+        "model": "F.CRATER",
+        "number": "NN-0503T19"
+      },
+      {
+        "slug": "brice-ss27",
+        "url": "https://www.niceness.jp/ja/products/brice-ss27",
+        "model": "BRICE",
+        "number": "NN-1601B19"
+      },
+      {
+        "slug": "marden-ss27",
+        "url": "https://www.niceness.jp/ja/products/marden-ss27",
+        "model": "MARDEN",
+        "number": "NN-1602Y19"
+      },
+      {
+        "slug": "m-chico-ss27",
+        "url": "https://www.niceness.jp/ja/products/m-chico-ss27",
+        "model": "M.CHICO",
+        "number": "NN-1301B19"
+      },
+      {
+        "slug": "m-jett-ss27",
+        "url": "https://www.niceness.jp/ja/products/m-jett-ss27",
+        "model": "M.JETT",
+        "number": "NN-1302B19"
+      },
+      {
+        "slug": "m-morley-ss27",
+        "url": "https://www.niceness.jp/ja/products/m-morley-ss27",
+        "model": "M.MORLEY",
+        "number": "NN-1303T19"
+      },
+      {
+        "slug": "h-chico-ss27",
+        "url": "https://www.niceness.jp/ja/products/h-chico-ss27",
+        "model": "H.CHICO",
+        "number": "NN-2501B19"
+      },
+      {
+        "slug": "h-jett-ss27",
+        "url": "https://www.niceness.jp/ja/products/h-jett-ss27",
+        "model": "H.JETT",
+        "number": "NN-2502B19"
+      },
+      {
+        "slug": "h-morley-ss27",
+        "url": "https://www.niceness.jp/ja/products/h-morley-ss27",
+        "model": "H.MORLEY",
+        "number": "NN-2503T19"
+      },
+      {
+        "slug": "b-hollis-ss27",
+        "url": "https://www.niceness.jp/ja/products/b-hollis-ss27",
+        "model": "B.HOLLIS",
+        "number": "NN-4501H19"
+      },
+      {
+        "slug": "hefner-ss27",
+        "url": "https://www.niceness.jp/ja/products/hefner-ss27",
+        "model": "HEFNER",
+        "number": "NN-4901A19"
+      },
+      {
+        "slug": "o-lowe-ss27",
+        "url": "https://www.niceness.jp/ja/products/o-lowe-ss27",
+        "model": "O.LOWE",
+        "number": "NN-4701A19"
+      },
+      {
+        "slug": "o-lowe-midi-ss27",
+        "url": "https://www.niceness.jp/ja/products/o-lowe-midi-ss27",
+        "model": "O.LOWE - MIDI",
+        "number": "NN-4702A19"
+      },
+      {
+        "slug": "o-lowe-petit-ss27",
+        "url": "https://www.niceness.jp/ja/products/o-lowe-petit-ss27",
+        "model": "O.LOWE - PETIT",
+        "number": "NN-4703A19"
+      },
+      {
+        "slug": "o-fats-ss27",
+        "url": "https://www.niceness.jp/ja/products/o-fats-ss27",
+        "model": "O.FATS",
+        "number": "NN-4704A19"
+      },
+      {
+        "slug": "krasner-ss27",
+        "url": "https://www.niceness.jp/ja/products/krasner-ss27",
+        "model": "KRASNER",
+        "number": "NN-5603F19"
+      },
+      {
+        "slug": "p-kooning-ss27",
+        "url": "https://www.niceness.jp/ja/products/p-kooning-ss27",
+        "model": "P.KOONING",
+        "number": "NN-2101B19"
+      },
+      {
+        "slug": "p-maxim-ss27",
+        "url": "https://www.niceness.jp/ja/products/p-maxim-ss27",
+        "model": "P.MAXIM",
+        "number": "NN-2102B19"
+      },
+      {
+        "slug": "p-howlett-ss27",
+        "url": "https://www.niceness.jp/ja/products/p-howlett-ss27",
+        "model": "P.HOWLETT",
+        "number": "NN-2103T19"
+      },
+      {
+        "slug": "c-kooning-ss27",
+        "url": "https://www.niceness.jp/ja/products/c-kooning-ss27",
+        "model": "C.KOONING",
+        "number": "NN-2201B19"
+      },
+      {
+        "slug": "c-maxim-ss27",
+        "url": "https://www.niceness.jp/ja/products/c-maxim-ss27",
+        "model": "C.MAXIM",
+        "number": "NN-2202B19"
+      },
+      {
+        "slug": "c-howlett-ss27",
+        "url": "https://www.niceness.jp/ja/products/c-howlett-ss27",
+        "model": "C.HOWLETT",
+        "number": "NN-2203T19"
+      },
+      {
+        "slug": "w-larry-ss27",
+        "url": "https://www.niceness.jp/ja/products/w-larry-ss27",
+        "model": "W.LARRY",
+        "number": "NN-3101B19"
+      },
+      {
+        "slug": "w-whitten-ss27",
+        "url": "https://www.niceness.jp/ja/products/w-whitten-ss27",
+        "model": "W.WHITTEN",
+        "number": "NN-3102T19"
+      },
+      {
+        "slug": "turnbull-ss27",
+        "url": "https://www.niceness.jp/ja/products/turnbull-ss27",
+        "model": "TURNBULL",
+        "number": "NN-3401C19"
+      },
+      {
+        "slug": "viallat-ss27",
+        "url": "https://www.niceness.jp/ja/products/viallat-ss27",
+        "model": "VIALLAT",
+        "number": "NN-3402B19"
+      },
+      {
+        "slug": "herbin-ss27",
+        "url": "https://www.niceness.jp/ja/products/herbin-ss27",
+        "model": "HERBIN",
+        "number": "NN-3403Y19"
+      },
+      {
+        "slug": "kenneth-ss27",
+        "url": "https://www.niceness.jp/ja/products/kenneth-ss27",
+        "model": "KENNETH",
+        "number": "NN-1401Y19"
+      },
+      {
+        "slug": "noland-ss27",
+        "url": "https://www.niceness.jp/ja/products/noland-ss27",
+        "model": "NOLAND",
+        "number": "NN-1402B19"
+      },
+      {
+        "slug": "philippe-ss27",
+        "url": "https://www.niceness.jp/ja/products/philippe-ss27",
+        "model": "PHILIPPE",
+        "number": "NN-5413A19"
+      },
+      {
+        "slug": "bridget-ss27",
+        "url": "https://www.niceness.jp/ja/products/bridget-ss27",
+        "model": "BRIDGET",
+        "number": "NN-5416A19"
+      },
+      {
+        "slug": "w-bridget-ss27",
+        "url": "https://www.niceness.jp/ja/products/w-bridget-ss27",
+        "model": "W.BRIDGET",
+        "number": "NN-5417A19"
+      },
+      {
+        "slug": "x-bridget-ss27",
+        "url": "https://www.niceness.jp/ja/products/x-bridget-ss27",
+        "model": "X.BRIDGET",
+        "number": "NN-5418A19"
+      },
+      {
+        "slug": "o-ledz-ss27",
+        "url": "https://www.niceness.jp/ja/products/o-ledz-ss27",
+        "model": "O.LEDZ",
+        "number": "NN-4602A19"
+      },
+      {
+        "slug": "o-m-ledz-ss27",
+        "url": "https://www.niceness.jp/ja/products/o-m-ledz-ss27",
+        "model": "O.M.LEDZ",
+        "number": "NN-4603A19"
+      },
+      {
+        "slug": "georgia-ss27",
+        "url": "https://www.niceness.jp/ja/products/georgia-ss27",
+        "model": "GEORGIA",
+        "number": "NN-5602F19"
+      },
+      {
+        "slug": "w-emilio-ss27",
+        "url": "https://www.niceness.jp/ja/products/w-emilio-ss27",
+        "model": "W.EMILIO",
+        "number": "NN-1901B19"
+      },
+      {
+        "slug": "w-romeo-ss27",
+        "url": "https://www.niceness.jp/ja/products/w-romeo-ss27",
+        "model": "W.ROMEO",
+        "number": "NN-1902Y19"
+      },
+      {
+        "slug": "s-rupert-ss27",
+        "url": "https://www.niceness.jp/ja/products/s-rupert-ss27",
+        "model": "S.RUPERT",
+        "number": "NN-2802B19"
+      },
+      {
+        "slug": "s-dickens-ss27",
+        "url": "https://www.niceness.jp/ja/products/s-dickens-ss27",
+        "model": "S.DICKENS",
+        "number": "NN-2803T19"
+      },
+      {
+        "slug": "d-maureen-ss27",
+        "url": "https://www.niceness.jp/ja/products/d-maureen-ss27",
+        "model": "D.MAUREEN",
+        "number": "NN-3201B19"
+      },
+      {
+        "slug": "d-tucker-ss27",
+        "url": "https://www.niceness.jp/ja/products/d-tucker-ss27",
+        "model": "D.TUCKER",
+        "number": "NN-3202Y19"
+      },
+      {
+        "slug": "d-sunny-ss27",
+        "url": "https://www.niceness.jp/ja/products/d-sunny-ss27",
+        "model": "D.SUNNY",
+        "number": "NN-3203T19"
+      },
+      {
+        "slug": "d-poons-ss27",
+        "url": "https://www.niceness.jp/ja/products/d-poons-ss27",
+        "model": "D.POONS",
+        "number": "NN-4503H19"
+      },
+      {
+        "slug": "d-mansell-ss27",
+        "url": "https://www.niceness.jp/ja/products/d-mansell-ss27",
+        "model": "D.MANSELL",
+        "number": "NN-4401Y19"
+      },
+      {
+        "slug": "d-moyet-ss27",
+        "url": "https://www.niceness.jp/ja/products/d-moyet-ss27",
+        "model": "D.MOYET",
+        "number": "NN-4402Y19"
+      },
+      {
+        "slug": "franz-ss27",
+        "url": "https://www.niceness.jp/ja/products/franz-ss27",
+        "model": "FRANZ",
+        "number": "NN-2601Y19"
+      },
+      {
+        "slug": "kline-ss27",
+        "url": "https://www.niceness.jp/ja/products/kline-ss27",
+        "model": "KLINE",
+        "number": "NN-2602Y19"
+      },
+      {
+        "slug": "egan-ss27",
+        "url": "https://www.niceness.jp/ja/products/egan-ss27",
+        "model": "EGAN",
+        "number": "NN-2603T19"
+      },
+      {
+        "slug": "locke-ss27",
+        "url": "https://www.niceness.jp/ja/products/locke-ss27",
+        "model": "LOCKE",
+        "number": "NN-4601A19"
+      },
+      {
+        "slug": "a-anish-ss27",
+        "url": "https://www.niceness.jp/ja/products/a-anish-ss27",
+        "model": "A.ANISH",
+        "number": "NN-3802B19"
+      },
+      {
+        "slug": "a-biddu-ss27",
+        "url": "https://www.niceness.jp/ja/products/a-biddu-ss27",
+        "model": "A.BIDDU",
+        "number": "NN-3803B19"
+      },
+      {
+        "slug": "a-romeo-ss27",
+        "url": "https://www.niceness.jp/ja/products/a-romeo-ss27",
+        "model": "A.ROMEO",
+        "number": "NN-3801Y19"
+      },
+      {
+        "slug": "a-kapoor-ss27",
+        "url": "https://www.niceness.jp/ja/products/a-kapoor-ss27",
+        "model": "A.KAPOOR",
+        "number": "NN-3804Y19"
+      },
+      {
+        "slug": "m-anish-ss27",
+        "url": "https://www.niceness.jp/ja/products/m-anish-ss27",
+        "model": "M.ANISH",
+        "number": "NN-3902B19"
+      },
+      {
+        "slug": "m-biddu-ss27",
+        "url": "https://www.niceness.jp/ja/products/m-biddu-ss27",
+        "model": "M.BIDDU",
+        "number": "NN-3903B19"
+      },
+      {
+        "slug": "m-romeo-ss27",
+        "url": "https://www.niceness.jp/ja/products/m-romeo-ss27",
+        "model": "M.ROMEO",
+        "number": "NN-3901Y19"
+      },
+      {
+        "slug": "m-kapoor-ss27",
+        "url": "https://www.niceness.jp/ja/products/m-kapoor-ss27",
+        "model": "M.KAPOOR",
+        "number": "NN-3904Y19"
+      },
+      {
+        "slug": "l-anish-ss27",
+        "url": "https://www.niceness.jp/ja/products/l-anish-ss27",
+        "model": "L.ANISH",
+        "number": "NN-4002B19"
+      },
+      {
+        "slug": "l-biddu-ss27",
+        "url": "https://www.niceness.jp/ja/products/l-biddu-ss27",
+        "model": "L.BIDDU",
+        "number": "NN-4003B19"
+      },
+      {
+        "slug": "l-romeo-ss27",
+        "url": "https://www.niceness.jp/ja/products/l-romeo-ss27",
+        "model": "L.ROMEO",
+        "number": "NN-4001Y19"
+      },
+      {
+        "slug": "l-kapoor-ss27",
+        "url": "https://www.niceness.jp/ja/products/l-kapoor-ss27",
+        "model": "L.KAPOOR",
+        "number": "NN-4004Y19"
+      },
+      {
+        "slug": "ware-ss27",
+        "url": "https://www.niceness.jp/ja/products/ware-ss27",
+        "model": "WARE",
+        "number": "NN-4101J19"
+      },
+      {
+        "slug": "stamos-ss27",
+        "url": "https://www.niceness.jp/ja/products/stamos-ss27",
+        "model": "STAMOS",
+        "number": "NN-4201J19"
+      },
+      {
+        "slug": "d-pelton-ss27",
+        "url": "https://www.niceness.jp/ja/products/d-pelton-ss27",
+        "model": "D.PELTON",
+        "number": "NN-4202J19"
+      },
+      {
+        "slug": "adler-ss27",
+        "url": "https://www.niceness.jp/ja/products/adler-ss27",
+        "model": "ADLER",
+        "number": "NN-3701T19"
+      },
+      {
+        "slug": "held-ss27",
+        "url": "https://www.niceness.jp/ja/products/held-ss27",
+        "model": "HELD",
+        "number": "NN-4502H19"
+      },
+      {
+        "slug": "jeff-ss27",
+        "url": "https://www.niceness.jp/ja/products/jeff-ss27",
+        "model": "JEFF",
+        "number": "NN-5302A19"
+      },
+      {
+        "slug": "todd-ss27",
+        "url": "https://www.niceness.jp/ja/products/todd-ss27",
+        "model": "TODD",
+        "number": "NN-5303A19"
+      },
+      {
+        "slug": "jello-ss27",
+        "url": "https://www.niceness.jp/ja/products/jello-ss27",
+        "model": "JELLO",
+        "number": "NN-5304A19"
+      },
+      {
+        "slug": "biafra-ss27",
+        "url": "https://www.niceness.jp/ja/products/biafra-ss27",
+        "model": "BIAFRA",
+        "number": "NN-5305A19"
+      },
+      {
+        "slug": "bayray-ss27",
+        "url": "https://www.niceness.jp/ja/products/bayray-ss27",
+        "model": "BAYRAY",
+        "number": "NN-5306A19"
+      },
+      {
+        "slug": "s-gibson-ss27",
+        "url": "https://www.niceness.jp/ja/products/s-gibson-ss27",
+        "model": "S.GIBSON",
+        "number": "NN-5401A19"
+      },
+      {
+        "slug": "s-cale-ss27",
+        "url": "https://www.niceness.jp/ja/products/s-cale-ss27",
+        "model": "S.CALE",
+        "number": "NN-5402A19"
+      },
+      {
+        "slug": "s-barrow-ss27",
+        "url": "https://www.niceness.jp/ja/products/s-barrow-ss27",
+        "model": "S.BARROW",
+        "number": "NN-5403A19"
+      },
+      {
+        "slug": "w-gibson-ss27",
+        "url": "https://www.niceness.jp/ja/products/w-gibson-ss27",
+        "model": "W.GIBSON",
+        "number": "NN-5404A19"
+      },
+      {
+        "slug": "w-cale-ss27",
+        "url": "https://www.niceness.jp/ja/products/w-cale-ss27",
+        "model": "W.CALE",
+        "number": "NN-5405A19"
+      },
+      {
+        "slug": "w-barrow-ss27",
+        "url": "https://www.niceness.jp/ja/products/w-barrow-ss27",
+        "model": "W.BARROW",
+        "number": "NN-5406A19"
+      },
+      {
+        "slug": "w-cave-ss27",
+        "url": "https://www.niceness.jp/ja/products/w-cave-ss27",
+        "model": "W.CAVE",
+        "number": "NN-5407A19"
+      },
+      {
+        "slug": "n-cave-ss27",
+        "url": "https://www.niceness.jp/ja/products/n-cave-ss27",
+        "model": "N.CAVE",
+        "number": "NN-5408A19"
+      },
+      {
+        "slug": "w-drew-ss27",
+        "url": "https://www.niceness.jp/ja/products/w-drew-ss27",
+        "model": "W.DREW",
+        "number": "NN-5410A19"
+      },
+      {
+        "slug": "irvine-ss27",
+        "url": "https://www.niceness.jp/ja/products/irvine-ss27",
+        "model": "IRVINE",
+        "number": "NN-5601F19"
+      }
+    ]
+  },
+  {
+    "season": "AW26",
+    "url": "https://www.niceness.jp/ja/products-season/aw26-collection",
+    "scope": "partial",
+    "products": [
+      {
+        "slug": "d-maureen",
+        "url": "https://www.niceness.jp/ja/products/d-maureen",
+        "model": "D.MAUREEN",
+        "number": "NN-0701B18"
+      },
+      {
+        "slug": "weldon",
+        "url": "https://www.niceness.jp/ja/products/weldon",
+        "model": "WELDON",
+        "number": "NN-3901A18"
+      },
+      {
+        "slug": "n-jett",
+        "url": "https://www.niceness.jp/ja/products/n-jett",
+        "model": "N.JETT",
+        "number": "NN-0301B18"
+      },
+      {
+        "slug": "n-morley",
+        "url": "https://www.niceness.jp/ja/products/n-morley",
+        "model": "N.MORLEY",
+        "number": "NN-0302T18"
+      },
+      {
+        "slug": "s-morley",
+        "url": "https://www.niceness.jp/ja/products/s-morley",
+        "model": "S.MORLEY",
+        "number": "NN-0304T18"
+      },
+      {
+        "slug": "o-romeo",
+        "url": "https://www.niceness.jp/ja/products/o-romeo",
+        "model": "O.ROMEO",
+        "number": "NN-2602Y18"
+      }
+    ]
+  },
+  {
+    "season": "SS26",
+    "url": "https://www.niceness.jp/ja/products-season/ss26-collection",
+    "scope": "partial",
+    "products": [
+      {
+        "slug": "romeo-26ss",
+        "url": "https://www.niceness.jp/products/romeo-26ss",
+        "model": "ROMEO",
+        "number": "NN-2701Y17"
+      }
+    ]
+  },
+  {
+    "season": "AW25",
+    "url": "https://www.niceness.jp/ja/products-season/aw25-collection",
+    "scope": "partial",
+    "products": [
+      {
+        "slug": "albarn",
+        "url": "https://www.niceness.jp/ja/products/albarn",
+        "model": "ALBARN",
+        "number": "NN-2302T16"
+      },
+      {
+        "slug": "hefner",
+        "url": "https://www.niceness.jp/ja/products/hefner",
+        "model": "HEFNER",
+        "number": null
+      },
+      {
+        "slug": "l-hefner",
+        "url": "https://www.niceness.jp/ja/products/l-hefner",
+        "model": "L.HEFNER",
+        "number": null
+      },
+      {
+        "slug": "monkman",
+        "url": "https://www.niceness.jp/en/products/monkman",
+        "model": "MONKMAN",
+        "number": null
+      },
+      {
+        "slug": "russell",
+        "url": "https://www.niceness.jp/en/products/russell",
+        "model": "RUSSELL",
+        "number": null
+      }
+    ]
+  },
+  {
+    "season": "SS25",
+    "url": "https://www.niceness.jp/ja/products-season/ss25-collection",
+    "scope": "partial",
+    "products": []
+  },
+  {
+    "season": "AW24",
+    "url": "https://www.niceness.jp/ja/products-season/aw24-collection",
+    "scope": "partial",
+    "products": []
+  }
+]
