@@ -5,3 +5,27 @@ assert(t015.includes('<h3>販売店の商品説明</h3>'),'T015 retailer source 
 assert(t015.includes('<a href="https://www.villagehatshop.com/products/vhs-long-bill-adjustable-baseball-cap" rel="external">VHS Long Bill Adjustable Baseball Cap, Style 222440 ↗</a>'),'T015 Village Hat Shop citation is linked in generated page');
 assert(t015.includes('<span class="small">Village Hat Shop</span>'),'T015 retailer publisher is visible');
 assert(html.length>=10);assert(existsSync(join(root,'robots.txt')));assert(existsSync(join(root,'sitemap.xml')));console.log(`Built ${html.length} HTML pages; ${jsonCount} valid JSON-LD blocks; local links and data exposure checks passed.`);
+const season=JSON.parse(readFileSync('content/articles.ss27.json','utf8'));
+const feature=readFileSync(join(root,'ss27/index.html'),'utf8');
+assert(readFileSync(join(root,'index.html'),'utf8').includes('href="/ss27/"'),'27SS feature is reachable from the home page');
+assert(readFileSync(join(root,'sitemap.xml'),'utf8').includes('/ss27/'),'27SS feature is on the sitemap');
+for(const a of season){
+ const route='/stories/'+a.slug+'/';
+ assert(feature.includes('href="'+route+'"'),'27SS feature links to '+route);
+ const story=readFileSync(join(root,route,'index.html'),'utf8');
+ assert(story.includes('href="/ss27/"'),'Story links back to 27SS feature');
+ assert(!story.includes('cdn.shopify.com')&&!story.includes('images.microcms-assets.io'),'No official photo hotlinks');
+ for(const s of a.sources){assert(story.includes(s.url),'Published story cites '+s.title);}
+}
+console.log('SS27 feature, article links, source links, and no official-photo embeds checked.');
+
+for(const group of JSON.parse(readFileSync('content/ss27-archive.json','utf8'))){
+ for(const ref of group.links){
+  const escaped=ref.url.replaceAll('&','&amp;');
+  assert(feature.includes(escaped),'Missing reference in feature: '+ref.url);
+  if(group.storySlug){
+    const story=readFileSync(join(root,'stories',group.storySlug,'index.html'),'utf8');
+    assert(story.includes(escaped),'Missing reference in related story: '+ref.url);
+  }
+ }
+}

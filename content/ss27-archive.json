@@ -1,0 +1,169 @@
+[
+  {
+    "title": "ALBARN｜折り返した腰を、季節ごとに見る",
+    "relation": "same_model",
+    "storySlug": "raglan-and-folded-waist-abrams-albarn-ss27",
+    "note": "同名だが別品番。SS27はコンパクトコットン、AW25はエイジング加工を施したチノ。AW26にも別品番がある。寸法、型紙や布が同一とは扱わない。",
+    "links": [
+      {
+        "label": "SS27 ALBARN · NN-1201T19（公式）",
+        "url": "https://www.niceness.jp/ja/products/albarn-ss27",
+        "season": "SS27"
+      },
+      {
+        "label": "AW26 ALBARN · NN-0801T18（KEROUAC）",
+        "url": "https://kerouac.okinawa/view/item/000000005066?category_page_id=ct5",
+        "season": "AW26"
+      },
+      {
+        "label": "AW25 ALBARN · NN-2302T16（公式）",
+        "url": "https://www.niceness.jp/ja/products/albarn",
+        "season": "AW25"
+      },
+      {
+        "label": "AW25シーズンと品番の記載（VELISTA）",
+        "url": "https://velista.biz/voice/20250722_753365",
+        "season": "AW25"
+      }
+    ]
+  },
+  {
+    "title": "D.MAUREEN｜経緯の構成が共通する同名の二着",
+    "relation": "same_model",
+    "storySlug": "ss27-warp-weft-garment-dye",
+    "note": "公式説明では、AW26とSS27で経がナイロン、緯がリネンと絹。混率と製品染めの記載も共通する。品番は別で、同じ生地ロットや型紙とは確認できない。",
+    "links": [
+      {
+        "label": "SS27 D.MAUREEN · NN-3201B19（公式）",
+        "url": "https://www.niceness.jp/ja/products/d-maureen-ss27",
+        "season": "SS27"
+      },
+      {
+        "label": "AW26 D.MAUREEN · NN-0701B18（公式）",
+        "url": "https://www.niceness.jp/ja/products/d-maureen",
+        "season": "AW26"
+      },
+      {
+        "label": "AW26シーズンの記載（WILD LIFE TAILOR）",
+        "url": "https://www.junonline.jp/wild-life-tailor/product/jacket-outerwear/other-outer/GJL56420?cc=31",
+        "season": "AW26"
+      }
+    ]
+  },
+  {
+    "title": "ポストマンバッグ｜トープの追加",
+    "relation": "reported",
+    "note": "AW25に登場した郵便配達員のバッグを着想源とするシリーズ。SS27のトープ追加は展示会取材で確認。どの素材・品番に当たるかは未確認なので、過去の別素材モデルと同一視しない。",
+    "links": [
+      {
+        "label": "27SS展示会の取材（FASHIONSNAP）",
+        "url": "https://www.fashionsnap.com/article/2026-06-10/niceness-27ss/",
+        "season": "SS27"
+      },
+      {
+        "label": "AW25 HEFNER・コットン（公式）",
+        "url": "https://www.niceness.jp/ja/products/hefner",
+        "season": "AW25"
+      },
+      {
+        "label": "AW25 L.HEFNER・革（公式）",
+        "url": "https://www.niceness.jp/ja/products/l-hefner",
+        "season": "AW25"
+      },
+      {
+        "label": "郵便バッグの背景を読む（公式Episode）",
+        "url": "https://www.niceness.jp/ja/episode/an-ally-for-new-roads",
+        "season": "AW25"
+      }
+    ]
+  },
+  {
+    "title": "動物チャーム｜バッファローのモチーフ",
+    "relation": "reported",
+    "note": "AW26に登場した動物チャームへ、SS27でバッファローの形を追加したと報じられた。SS27の個別品番と革の種類は未確認。",
+    "links": [
+      {
+        "label": "27SS展示会の取材（FASHIONSNAP）",
+        "url": "https://www.fashionsnap.com/article/2026-06-10/niceness-27ss/",
+        "season": "SS27"
+      },
+      {
+        "label": "AW26 WELDON · NN-3901A18（公式）",
+        "url": "https://www.niceness.jp/ja/products/weldon",
+        "season": "AW26"
+      }
+    ]
+  },
+  {
+    "title": "古いデニムの面を移す｜キャンバスからヘリンボーンへ",
+    "relation": "compare",
+    "storySlug": "ss27-herringbone-denim-print",
+    "note": "AW26のN.JETT／N.MORLEYとSS27のH.CHICO／H.MORLEYは、古いデニムをスキャンして別の布へ移す手法を比較できる。前者の地はリネンキャンバス、後者はリネンヘリンボーン。別品番・別の布。",
+    "links": [
+      {
+        "label": "AW26 N.JETT · NN-0301B18（公式）",
+        "url": "https://www.niceness.jp/ja/products/n-jett",
+        "season": "AW26"
+      },
+      {
+        "label": "AW26 N.MORLEY · NN-0302T18（公式）",
+        "url": "https://www.niceness.jp/ja/products/n-morley",
+        "season": "AW26"
+      }
+    ]
+  },
+  {
+    "title": "MORLEY｜フリスコ型で織りを見比べる",
+    "relation": "compare",
+    "storySlug": "ss27-m-morley-basket-weave",
+    "note": "SS27はナナコ織りのM.MORLEYとプリント麻のH.MORLEY。AW26にはシルク・綿を使ったS.MORLEY。フリスコの参照は共通しても、同一品番ではない。",
+    "links": [
+      {
+        "label": "SS27 H.MORLEY · NN-2503T19（公式）",
+        "url": "https://www.niceness.jp/ja/products/h-morley-ss27",
+        "season": "SS27"
+      },
+      {
+        "label": "AW26 S.MORLEY · NN-0304T18（公式）",
+        "url": "https://www.niceness.jp/ja/products/s-morley",
+        "season": "AW26"
+      }
+    ]
+  },
+  {
+    "title": "ROMEO｜箱型と胸ポケット、布ごとの違い",
+    "relation": "compare",
+    "storySlug": "macrame-stripe-air-a-romeo-ss27",
+    "note": "A.ROMEOの手織り麻を、O.ROMEOのウールとROMEOのデッドストック生地から読み比べる。ボックス型などの共通点はあるが、接頭辞が違う別モデル。",
+    "links": [
+      {
+        "label": "AW26 O.ROMEO · NN-2602Y18（公式）",
+        "url": "https://www.niceness.jp/ja/products/o-romeo",
+        "season": "AW26"
+      },
+      {
+        "label": "SS26 ROMEO · NN-2701Y17（公式）",
+        "url": "https://www.niceness.jp/products/romeo-26ss",
+        "season": "SS26"
+      }
+    ]
+  },
+  {
+    "title": "A-2の読み替え｜HADENと過去の革ジャン",
+    "relation": "compare",
+    "storySlug": "single-panel-buffalo-leather-haden-lang-ss27",
+    "note": "HADENの切り込みに対し、過去のMONKMAN／RUSSELLでA-2の参照を別方向から読める。革と設計を比べるリンクで、HADENの旧品番ではない。",
+    "links": [
+      {
+        "label": "AW25 MONKMAN（公式）",
+        "url": "https://www.niceness.jp/en/products/monkman",
+        "season": "AW25"
+      },
+      {
+        "label": "AW25 RUSSELL（公式）",
+        "url": "https://www.niceness.jp/en/products/russell",
+        "season": "AW25"
+      }
+    ]
+  }
+]

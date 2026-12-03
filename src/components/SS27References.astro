@@ -1,0 +1,27 @@
+---
+import referenceIndex from '../../content/ss27-archive.json';
+const {slug}=Astro.props;
+const listing=slug?referenceIndex.filter(x=>x.storySlug===slug):referenceIndex;
+const labels={same_model:'同名・別品番',reported:'継続を取材で確認',compare:'別モデルの比較'};
+---
+{listing.length>0&&<section class="archive-reference" aria-label="過去シーズンの参照">
+  <h2>過去シーズンをたどる</h2>
+  {!slug&&<p>同じ名前でも、布や品番は変わる。継続が確認できたものと、似たつくりを読み比べるためのモデルを分けた。</p>}
+  <div class="archive-list">{listing.map(group=><section class="archive-entry">
+    <p class="eyebrow">{labels[group.relation]}</p>
+    <h3>{group.title}</h3>
+    <p>{group.note}</p>
+    <ul>{group.links.map(link=><li><a href={link.url} rel="external">{link.label}</a></li>)}</ul>
+    {!slug&&group.storySlug&&<p><a href={`/stories/${group.storySlug}/`}>27SSの記事を読む</a></p>}
+  </section>)}</div>
+</section>}
+<style>
+ .archive-reference { margin-block:3rem; }
+ .archive-reference h2 { margin:0 0 .75rem; }
+ .archive-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr)); gap:1.5rem; }
+ .archive-entry { border-top:1px solid currentColor; padding-top:1rem; }
+ .archive-entry h3 { margin:.35rem 0 .65rem; }
+ .archive-entry ul { padding-inline-start:1.2rem; }
+ .archive-entry li { margin-block:.35rem; }
+ .archive-entry a { text-decoration:underline; text-underline-offset:.2em; }
+</style>

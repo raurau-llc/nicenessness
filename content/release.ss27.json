@@ -1,0 +1,508 @@
+{
+  "version": "SS27-2",
+  "recordedOn": "2026-12-04",
+  "scope": "新規13記事。既存シーズンの本文と過去のリリース記録は変更しない。継続と比較は参照リンクへ。",
+  "articles": [
+    {
+      "topicId": "T370",
+      "facts": [
+        {
+          "id": "F01",
+          "sourceIds": [
+            "B01"
+          ],
+          "claim": "27SSの題はAbstract Presence。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F02",
+          "sourceIds": [
+            "P.MAXIM"
+          ],
+          "claim": "レーヨン綿交織、スクリーン着色抜染の積層とスプレーフェード。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F03",
+          "sourceIds": [
+            "ROTHKO"
+          ],
+          "claim": "糸の風合いと番手を変えたジャカードチェック。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F04",
+          "sourceIds": [
+            "H01"
+          ],
+          "claim": "抽象表現主義の身振り的な絵画と色面の比較。",
+          "kind": "historical_fact"
+        }
+      ],
+      "sourceClaimsSha256": "d4a469fcee5b2fc5485391f763641880095268af8bf69e7ce4647859793926cb",
+      "storySha256": "0bbd1fd04e2a6f5fc21cba5730244604fcb03336b47cad13b5607f0de7f4cc65"
+    },
+    {
+      "topicId": "T371",
+      "facts": [
+        {
+          "id": "F01",
+          "sourceIds": [
+            "H.CHICO"
+          ],
+          "claim": "ロコジャケット。ヴィンテージデニムの表面をスキャンしリネンヘリンボーンへプリント。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F02",
+          "sourceIds": [
+            "H.MORLEY"
+          ],
+          "claim": "フリスコトラウザー。縦落ち・擦れをプリントしリネンのフシや織りむらを重ねる。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F03",
+          "sourceIds": [
+            "H01"
+          ],
+          "claim": "デニムの例は藍色の経糸と白い緯糸による綿綾織り。",
+          "kind": "historical_fact"
+        }
+      ],
+      "sourceClaimsSha256": "8086cc7314bddd48248c948a7f75b88a350f65995c9140e9aa1b30c8c1e7a00e",
+      "storySha256": "5460564e31fde2f95e2f5fc6def12397453969e35e12b9a1582100b37078d43a"
+    },
+    {
+      "topicId": "T372",
+      "facts": [
+        {
+          "id": "F01",
+          "sourceIds": [
+            "STAMOS"
+          ],
+          "claim": "二着分の丸胴を捻って重ねた二重身頃。染め分けたリバーシブル。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F02",
+          "sourceIds": [
+            "LATEEF"
+          ],
+          "claim": "アズマ丸胴裏毛。1940年代参照。Vとクルーのダブルフロント、杢へのヘリンボーンプリント。",
+          "kind": "brand_statement"
+        }
+      ],
+      "sourceClaimsSha256": "c0ecbb2212aa69d923b959a65561acaf9854e19f3ab462b21329ad3e236643bd",
+      "storySha256": "b9699befcc16375d9e241eed797d7217cde89f394025f5c29896b7cbfbc810fc"
+    },
+    {
+      "topicId": "T373",
+      "facts": [
+        {
+          "id": "F01",
+          "sourceIds": [
+            "B01"
+          ],
+          "claim": "27SSメンズ・ウィメンズのルック。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F02",
+          "sourceIds": [
+            "R01"
+          ],
+          "claim": "展示会取材にて、工藤佑斗がポラロイドで撮影と報道。",
+          "kind": "reported_fact"
+        },
+        {
+          "id": "F03",
+          "sourceIds": [
+            "H01"
+          ],
+          "claim": "Model 95発売は1948年、総合フィルムのSX-70発売は1972年。",
+          "kind": "historical_fact"
+        },
+        {
+          "id": "F04",
+          "sourceIds": [
+            "B02"
+          ],
+          "claim": "工藤佑斗によるSilver Lakeの写真企画。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F05",
+          "sourceIds": [
+            "P.MAXIM"
+          ],
+          "claim": "着色抜染とフェードが服の表情を形成。",
+          "kind": "brand_statement"
+        }
+      ],
+      "sourceClaimsSha256": "392ef127f6c671a52c80c5c8c149a14577c72d58b919e6ee1c81810907cc61b2",
+      "storySha256": "2340bbe742efadafdd18db6ef04d4d1fdfb96c513fc4f5aee88e3cd1958e78e0"
+    },
+    {
+      "topicId": "T374",
+      "facts": [
+        {
+          "id": "F01",
+          "kind": "history",
+          "sourceIds": [
+            "H01"
+          ],
+          "claim": "米国空軍博物館の掲載例は1937年に支給され、1941年に航空機実演で着用された。"
+        },
+        {
+          "id": "F02",
+          "kind": "brand_statement",
+          "sourceIds": [
+            "B01"
+          ],
+          "claim": "HADENは1950〜60年代のA-2を参照し、一枚革への切り込みでポケットとエポーレットを構成する。"
+        },
+        {
+          "id": "F03",
+          "kind": "brand_statement",
+          "sourceIds": [
+            "B02"
+          ],
+          "claim": "LANGは1950〜70年代の米国モーターサイクル文化に着想を得て、部品・切り替えを抑え、革一枚を立体成形する。"
+        },
+        {
+          "id": "F04",
+          "kind": "brand_statement",
+          "sourceIds": [
+            "B01",
+            "B02"
+          ],
+          "claim": "両品とも表革がバッファローの日本製。説明はタンニン鞣し後に少量のクロムによる再鞣しを記す。"
+        }
+      ],
+      "sourceClaimsSha256": "26fda847f72077e5e1def19b9bed2ead5cf83331cb0042376a58865bd2513668",
+      "storySha256": "85c0b3db71a77d66ebe7f16893719a48758e9e9e7e84a21315bad39cd17b8547"
+    },
+    {
+      "topicId": "T375",
+      "facts": [
+        {
+          "id": "F01",
+          "kind": "brand_statement",
+          "sourceIds": [
+            "B01"
+          ],
+          "claim": "ABRAMSは1950〜60年代のワークウェアを参照するラグランのカバーオール。コンパクトコットン糸を用い、着込んだような加工も施す。"
+        },
+        {
+          "id": "F02",
+          "kind": "brand_statement",
+          "sourceIds": [
+            "B02"
+          ],
+          "claim": "ALBARNは1940年代のミリタリーチノに着想を得て、ウエストを畳んだタックを設けた。コンパクトコットン糸のチノクロスを用いる。"
+        },
+        {
+          "id": "F03",
+          "kind": "history",
+          "sourceIds": [
+            "H01"
+          ],
+          "claim": "米海軍の1942〜43年の制服史は作業服章に将校・上等兵曹向けの綿のカーキ制服を記録する。"
+        },
+        {
+          "id": "F04",
+          "kind": "brand_statement",
+          "sourceIds": [
+            "B01",
+            "B02"
+          ],
+          "claim": "いずれも日本製で、ABRAMSの身頃と内側ポケット、ALBARNの素材欄はいずれも綿100％。"
+        }
+      ],
+      "sourceClaimsSha256": "5c68ce1f3a1a701b9fcefe42d0d8ef6bbad60530b8f48f74d495b94630891689",
+      "storySha256": "d8c849a848a1895b8855ceccc65899f917c4d08b53d12467937654fa0df4d0cb"
+    },
+    {
+      "topicId": "T376",
+      "facts": [
+        {
+          "id": "F01",
+          "kind": "brand_statement",
+          "sourceIds": [
+            "B01"
+          ],
+          "claim": "A.ROMEOのボーダーはインドの職人がリネン糸七色で手織りし、マクラメの技法を採った。商品ページはインド製と表示する。"
+        },
+        {
+          "id": "F02",
+          "kind": "brand_statement",
+          "sourceIds": [
+            "B01"
+          ],
+          "claim": "1940年代のシャツを参考にした箱型と、ワークシャツ由来の胸ポケット。身頃はリネン100％、背ヨークは綿100％。"
+        },
+        {
+          "id": "F03",
+          "kind": "history",
+          "sourceIds": [
+            "H01"
+          ],
+          "claim": "ゲティAATはマクラメを結びによる布構成の技法に分類する。"
+        },
+        {
+          "id": "F04",
+          "kind": "history",
+          "sourceIds": [
+            "H02"
+          ],
+          "claim": "MoMA所蔵のKnotted Chair（1995年）は、マクラメを応用し、手で結んだ紐を型にかけ、樹脂で硬化させた椅子。"
+        }
+      ],
+      "sourceClaimsSha256": "c0b01ff277ff91143881240b46aab4066e9b5bb378012e8b6f69f79cc30a84c3",
+      "storySha256": "5803453b231dc03a3ab036f574505ff4d30f4e693ae7b466cdc9093f6e56b516"
+    },
+    {
+      "topicId": "T377",
+      "facts": [
+        {
+          "id": "F01",
+          "sourceIds": [
+            "F01"
+          ],
+          "claim": "アズマ丸胴裏毛、身頃・リブ・フード裏は綿。手加工、ジャケットに近い組み立て。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F02",
+          "sourceIds": [
+            "F02"
+          ],
+          "claim": "アズマ丸胴裏毛、身頃綿、リブ綿95％・PU5％。杢に薄いヘリンボーンを印刷。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F03",
+          "sourceIds": [
+            "F03"
+          ],
+          "claim": "裏毛の代表構造と裏起毛の違い。",
+          "kind": "maker_statement"
+        },
+        {
+          "id": "F04",
+          "sourceIds": [
+            "F04"
+          ],
+          "claim": "丸胴Tシャツの構造例。",
+          "kind": "maker_statement"
+        },
+        {
+          "id": "F05",
+          "sourceIds": [
+            "F05"
+          ],
+          "claim": "別メーカーのアズマ丸胴裏毛の実例。",
+          "kind": "maker_statement"
+        }
+      ],
+      "sourceClaimsSha256": "21fc6853dccb1789a98644cf2538e54c7394bcffe69d7458016bbd459d6fae7f",
+      "storySha256": "0fa7f6288d6e19a3c1967c5c22134b08e62c0290f3bca14e333181efc494d6f7"
+    },
+    {
+      "topicId": "T378",
+      "facts": [
+        {
+          "id": "F01",
+          "sourceIds": [
+            "F01"
+          ],
+          "claim": "WILLIE本体綿67・ラミー33。英国1950年代参考、フック・内蔵フード、摩擦時のチョークマーク。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F02",
+          "sourceIds": [
+            "F02"
+          ],
+          "claim": "BLINDは綿67・ラミー33、高密度織り、4ポケット、加工、防風・透湿はブランド記載。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F03",
+          "sourceIds": [
+            "F03"
+          ],
+          "claim": "比較例として、長繊維の綿を高密度で織り、膨潤により隙間が狭まる。",
+          "kind": "technical_reference"
+        },
+        {
+          "id": "F04",
+          "sourceIds": [
+            "F04"
+          ],
+          "claim": "メーカー仕様では綿100％でも銘柄ごとに番手・組織・耐水圧等が異なる。",
+          "kind": "technical_reference"
+        },
+        {
+          "id": "F05",
+          "sourceIds": [
+            "F05"
+          ],
+          "claim": "ラミーは靱皮、綿は種子繊維。ラミーの夏着物・韓服での利用例。",
+          "kind": "collection_reference"
+        }
+      ],
+      "sourceClaimsSha256": "34fe728fb3a1e809d29ace67f4f8582f3f1319bf19e62377701050b3e1d62130",
+      "storySha256": "c1e46bf8cf2e539961a911dd1e8b2f9306145c8df649ee659c73297e7e32fd27"
+    },
+    {
+      "topicId": "T379",
+      "facts": [
+        {
+          "id": "F01",
+          "sourceIds": [
+            "F01"
+          ],
+          "claim": "スビン綿・ヘンプによるナナコ織り。本体53/47、腰裏95/5、部分使い牛革。フリスコとスラックス構造。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F02",
+          "sourceIds": [
+            "F02"
+          ],
+          "claim": "バスケット織りでは複数の糸を組にして交差させる。2×2は代表例。",
+          "kind": "technical_reference"
+        },
+        {
+          "id": "F03",
+          "sourceIds": [
+            "F03"
+          ],
+          "claim": "Suvinは超長繊維綿の品種。",
+          "kind": "technical_reference"
+        },
+        {
+          "id": "F04",
+          "sourceIds": [
+            "F04"
+          ],
+          "claim": "H.MORLEYはリネンヘリンボーンにデニムの表面をプリント。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F05",
+          "sourceIds": [
+            "F05"
+          ],
+          "claim": "AW26 S.MORLEYはフリスコ型、シルク・綿のコーデュロイ。",
+          "kind": "brand_statement"
+        }
+      ],
+      "sourceClaimsSha256": "709c9ab81506d4f76cd2fb1ad9ca0fd787867626e21f661273eb6a1ceb4592d5",
+      "storySha256": "5fb14e523ac2d0c306b230d7e6da4c5e8677c4714594a4e0a3d029e6991e3805"
+    },
+    {
+      "topicId": "T380",
+      "facts": [
+        {
+          "id": "F01",
+          "sourceIds": [
+            "F01"
+          ],
+          "claim": "D.MAUREENは経ナイロン・緯リネンと絹、75/15/10、製品染め。英仏の服を参照。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F02",
+          "sourceIds": [
+            "F02"
+          ],
+          "claim": "D.TUCKERは同じ公開混率と経緯構成、製品染め。米英の服を参照。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F03",
+          "sourceIds": [
+            "F03"
+          ],
+          "claim": "織物は経と緯に別の糸群を置く。",
+          "kind": "technical_reference"
+        },
+        {
+          "id": "F04",
+          "sourceIds": [
+            "F04"
+          ],
+          "claim": "製品染めは裁断・縫製後に染める。",
+          "kind": "technical_reference"
+        }
+      ],
+      "sourceClaimsSha256": "69ee2bbf5cf3eedefe07a29f830a1663af339ab495532cb17c7d7800b35a45c0",
+      "storySha256": "2803f116ca3f1664627c35d5be204a72fccb6df7cf865db2a31219363d477db1"
+    },
+    {
+      "topicId": "T381",
+      "facts": [
+        {
+          "id": "F01",
+          "sourceIds": [
+            "F01"
+          ],
+          "claim": "3ply糸の織りピケ、表地と裏地の部位別混率、日本製。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F02",
+          "sourceIds": [
+            "F02"
+          ],
+          "claim": "撚糸は二本以上の単糸を撚り合わせる。",
+          "kind": "technical_reference"
+        },
+        {
+          "id": "F03",
+          "sourceIds": [
+            "F03"
+          ],
+          "claim": "歴史的織物資料のピケは表に凹凸を作る。",
+          "kind": "collection_reference"
+        }
+      ],
+      "sourceClaimsSha256": "b04a064479dad27604374931974204cab422ccf9371046034d3983bd12910e04",
+      "storySha256": "eb6a754a5fad22576174b7989b7cdcd67d719f5f6f641dcbb7d4c8bf1231d96b"
+    },
+    {
+      "topicId": "T382",
+      "facts": [
+        {
+          "id": "F01",
+          "sourceIds": [
+            "F01"
+          ],
+          "claim": "身頃リネン・ラミー各50％。太いリネン糸のネップ、製品加工のフェード、インディゴの注意。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F02",
+          "sourceIds": [
+            "F02"
+          ],
+          "claim": "リネンヘリンボーンにデニムの表面をプリント。",
+          "kind": "brand_statement"
+        },
+        {
+          "id": "F03",
+          "sourceIds": [
+            "F03"
+          ],
+          "claim": "製品仕上げでデニムの経年風の色むらを作る技法の説明。",
+          "kind": "technical_reference"
+        }
+      ],
+      "sourceClaimsSha256": "5cce42a223e49bfcff95d057344518e8713b373df9b41fac541d2e5e1a869103",
+      "storySha256": "628242412776d92415e387c7f375f0f6faee0959c41be03ef5c5ac36206fdd5b"
+    }
+  ]
+}
